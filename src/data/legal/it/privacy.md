@@ -2,7 +2,7 @@
 title: Informativa sulla privacy
 description: Quali dati personali tratta l'app Rosanero, perché, e quali diritti hai.
 eyebrow: Legale · Privacy
-updated: 2026-11-25
+updated: 2026-11-30
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Titolare del trattamento" }
@@ -29,7 +29,7 @@ Non è stato nominato un responsabile della protezione dei dati (DPO), non ricor
 
 <h2 id="sez-2">2. Puoi usare Rosanero senza account</h2>
 
-Partite, risultati, classifiche e i video della Community sono consultabili **senza registrarsi**, e anche la bacheca dei suggerimenti funziona senza account. Se non crei un account non trattiamo alcun dato identificativo: restano solo i dati tecnici e diagnostici descritti al § 3.3, la registrazione per le notifiche push (§ 3.6), le informazioni tecniche necessarie a consegnarti i contenuti, se usi la bacheca ciò che ci invii lì (§ 3.4) e, se guardi i video della Community, i dati che raccoglie YouTube (§ 3.7).
+Partite, risultati, classifiche, i risultati del voto dei tifosi e i video della Community sono consultabili **senza registrarsi**, e anche la bacheca dei suggerimenti funziona senza account. Se non crei un account non trattiamo alcun dato identificativo: restano solo i dati tecnici e diagnostici descritti al § 3.3, la registrazione per le notifiche push (§ 3.6), le informazioni tecniche necessarie a consegnarti i contenuti, se usi la bacheca ciò che ci invii lì (§ 3.4) e, se guardi i video della Community, i dati che raccoglie YouTube (§ 3.7).
 
 <h2 id="sez-3">3. Quali dati trattiamo</h2>
 
@@ -115,6 +115,12 @@ Nella scheda *Community* trovi video pubblici di YouTube scelti tra i canali che
 - **Cosa sappiamo noi.** Non riceviamo quali video guardi né per quanto tempo. Per farti riprendere un video da dove l'hai lasciato, anche dalla scheda *Continua a guardare*, l'app conserva **solo sul tuo dispositivo** il punto in cui hai interrotto ogni video (l'identificativo, il titolo, la miniatura e il canale del video, il secondo e le date) per **30 giorni al massimo**: non lascia mai il dispositivo, e puoi cancellarlo in *Impostazioni → Privacy → Cancella cronologia video*, oppure eliminando l'app. Un video guardato fino alla fine, o che non è più nella sezione, non viene più conservato. Con Analytics (§ 3.3), se non l'hai spento, l'app registra solo che hai aperto un video, con la sua categoria e il canale, e se l'hai aperto su YouTube, con il canale, o condiviso: mai il titolo, né quale video.
 - **Fuori dall'app.** Se apri un video su YouTube passi all'app di YouTube o al browser, dove valgono le regole di YouTube.
 
+### 3.8 Il voto dei tifosi e gli avvisi delle partite
+
+Nella pagina di ogni partita del Palermo puoi votare il **pronostico**, il **migliore in campo** e giocare a *Indovina l'undici*. Per votare serve un account: per ogni voto conserviamo l'**identificativo del tuo account**, la **partita**, il **tipo di voto**, la **tua scelta** (per *Indovina l'undici*, la formazione che hai scelto) e la **data**. Gli altri vedono solo i totali e le percentuali, mai chi ha votato cosa. I voti restano finché l'account esiste, per i numeri della stagione: se elimini l'account, i tuoi voti vengono cancellati e tolti dai totali.
+
+Con *Avvisami* puoi chiedere, partita per partita, di essere avvisato quando escono le formazioni o si apre il voto. L'avviso è legato all'**installazione dell'app** (§ 3.6), non all'account: conserviamo la partita e gli avvisi che hai chiesto, e li cancelliamo quando la partita finisce.
+
 <h2 id="sez-4">4. Perché trattiamo questi dati e su quale base giuridica</h2>
 
 <div class="table-wrap">
@@ -129,6 +135,7 @@ Nella scheda *Community* trovi video pubblici di YouTube scelti tra i canali che
 | Gestire suggerimenti e segnalazioni, rispondere e pubblicare sulla bacheca quelli approvati | § 3.4 | Legittimo interesse — lett. f) |
 | Invitarti alla beta e scriverti durante il test | § 3.5 | Consenso — lett. a) |
 | Inviarti le notifiche push che hai attivato | § 3.6 | Legittimo interesse — lett. f) |
+| Raccogliere e mostrare il voto dei tifosi; inviarti gli avvisi *Avvisami* | § 3.8 | Esecuzione del contratto — lett. b) |
 | Scegliere, in base all'uso dell'app, a chi inviare alcuni annunci | § 3.3, § 3.6 | Legittimo interesse — lett. f) |
 
 </div>
@@ -165,6 +172,8 @@ Alcuni dei fornitori sopra elencati hanno sede negli Stati Uniti. Quando ciò co
 <h2 id="sez-8">8. Per quanto tempo li conserviamo</h2>
 
 - **Dati dell'account**: finché l'account esiste. Se lo elimini, i dati collegati vengono cancellati insieme a esso (vedi § 9). Restano solo nei backup notturni del database, conservati sullo stesso server: cancelliamo quelli più vecchi di 7 giorni, quindi entro 10 giorni non ne resta traccia.
+- **Voti** (§ 3.8): finché l'account esiste; se lo elimini, vengono cancellati con l'account.
+- **Avvisi *Avvisami*** (§ 3.8): fino alla fine della partita.
 - **Sessioni**: fino alla scadenza o alla disconnessione.
 - **Codici di verifica**: 10 minuti, il tempo della loro validità.
 - **Dati diagnostici**: le segnalazioni di crash 90 giorni; gli eventi di utilizzo 2 mesi, dopo i quali restano solo report aggregati, che non identificano nessuno.
@@ -176,7 +185,7 @@ Alcuni dei fornitori sopra elencati hanno sede negli Stati Uniti. Quando ciò co
 
 <h2 id="sez-9">9. Cancellare l'account</h2>
 
-Puoi eliminare il tuo account **direttamente dall'app**, in *Impostazioni → Elimina account*. La cancellazione è immediata: rimuove il profilo, le identità collegate e le sessioni, scollega dall'account le registrazioni per le notifiche push dei tuoi dispositivi, revoca l'autorizzazione concessa ad Apple se avevi effettuato l'accesso con Apple, e l'app ti disconnette, rimuovendo il token di sessione dal dispositivo. È un'operazione **irreversibile**.
+Puoi eliminare il tuo account **direttamente dall'app**, in *Impostazioni → Elimina account*. La cancellazione è immediata: rimuove il profilo, le identità collegate, le sessioni e i tuoi voti, scollega dall'account le registrazioni per le notifiche push dei tuoi dispositivi, revoca l'autorizzazione concessa ad Apple se avevi effettuato l'accesso con Apple, e l'app ti disconnette, rimuovendo il token di sessione dal dispositivo. È un'operazione **irreversibile**.
 
 Non vengono cancellati: le richieste approvate sulla bacheca, che rimuoviamo se ce lo chiedi, anche senza eliminare l'account; i dati di Firebase, che non sono collegati all'account; le registrazioni per le notifiche push, che restano anonime, così continui a ricevere le notifiche che hai attivato (§ 3.6); le email scambiate con il supporto; i backup del database, dove i dati restano al massimo 10 giorni. I tempi sono al § 8. Le istruzioni passo per passo, anche per chi non ha più l'app, sono nella pagina [Eliminazione account](/delete-account/).
 

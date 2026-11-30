@@ -2,7 +2,7 @@
 title: Privacy Policy
 description: What personal data the Rosanero app processes, why, and what rights you have.
 eyebrow: Legal · Privacy
-updated: 2026-11-25
+updated: 2026-11-30
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Data controller" }
@@ -31,7 +31,7 @@ No Data Protection Officer has been appointed, as the conditions requiring one d
 
 <h2 id="sez-2">2. You can use Rosanero without an account</h2>
 
-Matches, results, standings and the Community's videos are browsable **without signing up**, and the suggestions board works without an account too. If you do not create an account we process no identifying data: only the technical and diagnostic data described in § 3.3, the push notification registration (§ 3.6), the technical information needed to deliver content to you, what you send us on the board if you use it (§ 3.4) and, if you watch the Community's videos, the data YouTube collects (§ 3.7).
+Matches, results, standings, the fans' vote results and the Community's videos are browsable **without signing up**, and the suggestions board works without an account too. If you do not create an account we process no identifying data: only the technical and diagnostic data described in § 3.3, the push notification registration (§ 3.6), the technical information needed to deliver content to you, what you send us on the board if you use it (§ 3.4) and, if you watch the Community's videos, the data YouTube collects (§ 3.7).
 
 <h2 id="sez-3">3. What we process</h2>
 
@@ -117,6 +117,12 @@ In the *Community* tab you find public YouTube videos picked from the channels w
 - **What we know.** We do not receive which videos you watch or for how long. So that you can resume a video where you left it, from the *Continua a guardare* card too, the app keeps, **on your device only**, where you stopped each video (the video's identifier, title, thumbnail and channel, the second and the dates) for **30 days at most**: it never leaves the device, and you can delete it under *Settings → Privacy → Clear Video History*, or by deleting the app. A video watched to the end, or no longer in the section, is no longer kept. With Analytics (§ 3.3), unless you turned it off, the app records only that you opened a video, with its category and channel, and whether you opened it on YouTube, with its channel, or shared it: never the title, nor which video.
 - **Outside the app.** If you open a video on YouTube you move to the YouTube app or the browser, where YouTube's rules apply.
 
+### 3.8 The fans' vote and match reminders
+
+On each Palermo match's page you can vote on the **prediction** and the **man of the match**, and play *Indovina l'undici* (guess the starting eleven). Voting needs an account: for each vote we keep your **account identifier**, the **match**, the **kind of vote**, **your choice** (for *Indovina l'undici*, the line-up you picked) and the **date**. Others see only totals and percentages, never who voted for what. Votes are kept for as long as the account exists, for the season's figures: if you delete your account, your votes are deleted and taken out of the totals.
+
+With *Avvisami* you can ask, match by match, to be told when the line-ups are out or the vote opens. The reminder belongs to the **app installation** (§ 3.6), not to the account: we keep the match and the reminders you asked for, and delete them when the match is over.
+
 <h2 id="sez-4">4. Why we process it, and on what legal basis</h2>
 
 <div class="table-wrap">
@@ -131,6 +137,7 @@ In the *Community* tab you find public YouTube videos picked from the channels w
 | Handling suggestions and reports, replying, and publishing the approved ones on the board | § 3.4 | Legitimate interest — (f) |
 | Inviting you to the beta and writing to you during the test | § 3.5 | Consent — (a) |
 | Sending you the push notifications you turned on | § 3.6 | Legitimate interest — (f) |
+| Collecting and showing the fans' vote; sending you the *Avvisami* reminders | § 3.8 | Performance of a contract — (b) |
 | Picking, by how the app is used, who receives some announcements | § 3.3, § 3.6 | Legitimate interest — (f) |
 
 </div>
@@ -167,6 +174,8 @@ Some of the providers listed above are based in the United States. Where this in
 <h2 id="sez-8">8. How long we keep it</h2>
 
 - **Account data**: for as long as the account exists. If you delete it, the data attached to it is deleted with it (see § 9). It then remains only in the nightly database backups, kept on the same server: we delete those older than 7 days, so within 10 days no trace of it remains.
+- **Votes** (§ 3.8): for as long as the account exists; if you delete it, they are deleted with it.
+- ***Avvisami* reminders** (§ 3.8): until the match is over.
 - **Sessions**: until they expire or you sign out.
 - **Verification codes**: 10 minutes, as long as they are valid.
 - **Diagnostic data**: crash reports 90 days; usage events 2 months, after which only aggregated reports remain, which do not identify anyone.
@@ -178,7 +187,7 @@ Some of the providers listed above are based in the United States. Where this in
 
 <h2 id="sez-9">9. Deleting your account</h2>
 
-You can delete your account **from inside the app**, under *Settings → Delete Account*. Deletion is immediate: it removes your profile, your linked identities and your sessions, unlinks your devices' push notification registrations from the account, revokes the authorisation you granted to Apple if you had signed in with Apple, and the app signs you out, removing the session token from your device. It is **irreversible**.
+You can delete your account **from inside the app**, under *Settings → Delete Account*. Deletion is immediate: it removes your profile, your linked identities, your sessions and your votes, unlinks your devices' push notification registrations from the account, revokes the authorisation you granted to Apple if you had signed in with Apple, and the app signs you out, removing the session token from your device. It is **irreversible**.
 
 It does not delete: the requests approved on the board, which we remove if you ask us to, even without deleting the account; Firebase data, which is not linked to the account; the push notification registrations, which stay anonymous, so you keep getting the notifications you turned on (§ 3.6); your emails with support; the database backups, where the data stays for at most 10 days. Retention periods are in § 8. Step-by-step instructions, including for people who no longer have the app, are on the [Account deletion](/en/delete-account/) page.
 

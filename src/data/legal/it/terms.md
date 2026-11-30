@@ -2,7 +2,7 @@
 title: Termini di servizio
 description: Le condizioni d'uso dell'app Rosanero.
 eyebrow: Legale · Termini
-updated: 2026-11-10
+updated: 2026-11-30
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Chi siamo, e cosa non siamo" }
@@ -13,18 +13,19 @@ toc:
   - { id: sez-6, label: "6. I contenuti" }
   - { id: sez-7, label: "7. I video di YouTube" }
   - { id: sez-8, label: "8. Suggerimenti e segnalazioni" }
-  - { id: sez-9, label: "9. Disponibilità del servizio" }
-  - { id: sez-10, label: "10. Responsabilità" }
-  - { id: sez-11, label: "11. Modifiche ai termini" }
-  - { id: sez-12, label: "12. Legge applicabile e foro" }
-  - { id: sez-13, label: "13. Contatti" }
+  - { id: sez-9, label: "9. Il voto dei tifosi" }
+  - { id: sez-10, label: "10. Disponibilità del servizio" }
+  - { id: sez-11, label: "11. Responsabilità" }
+  - { id: sez-12, label: "12. Modifiche ai termini" }
+  - { id: sez-13, label: "13. Legge applicabile e foro" }
+  - { id: sez-14, label: "14. Contatti" }
 ---
 
 <h2 id="sez-1">1. Chi siamo, e cosa non siamo</h2>
 
 Rosanero è un'applicazione realizzata da **Vincenzo Stira** e dedicata ai tifosi del Palermo F.C.
 
-È un'app **non ufficiale**: non è affiliata, sponsorizzata, approvata o in alcun modo collegata al Palermo F.C., né a leghe, federazioni o altri titolari di diritti sportivi. Non usiamo il nome del club come marchio, né il suo stemma, il suo logo o la sua immagine coordinata; il nome della squadra compare unicamente in senso descrittivo, per indicare le partite e i risultati di cui l'app parla. Tutti i marchi citati appartengono ai rispettivi titolari.
+È un'app **non ufficiale**: non è affiliata, sponsorizzata, approvata o in alcun modo collegata al Palermo F.C., né a leghe, federazioni o altri titolari di diritti sportivi. Non usiamo il nome del club come marchio, né il suo stemma, il suo logo o la sua immagine coordinata come segni nostri: il nome della squadra compare unicamente in senso descrittivo, per indicare le partite e i risultati di cui l'app parla, e gli stemmi e le foto che l'app può mostrare sono contenuti di terzi (§ 6). Tutti i marchi citati appartengono ai rispettivi titolari.
 
 <h2 id="sez-2">2. Accettazione</h2>
 
@@ -51,7 +52,13 @@ Non puoi: interferire con il funzionamento del servizio o tentare di accedervi s
 
 <h2 id="sez-6">6. I contenuti</h2>
 
-I dati sportivi (partite, risultati, classifiche) sono **informazioni di cronaca** raccolte da fonti pubbliche. Li offriamo a titolo informativo: possono contenere errori, ritardi o omissioni, e **non costituiscono una fonte ufficiale**. Non fare affidamento sull'app per decisioni che richiedano dati certi — a titolo di esempio, scommesse, acquisto di biglietti o spostamenti.
+I dati sportivi (partite, risultati, classifiche) sono **informazioni di cronaca** raccolte da un fornitore di dati sportivi e da fonti pubbliche. Li offriamo a titolo informativo: possono contenere errori, ritardi o omissioni, e **non costituiscono una fonte ufficiale**. Non fare affidamento sull'app per decisioni che richiedano dati certi — a titolo di esempio, scommesse, acquisto di biglietti o spostamenti.
+
+Insieme ai dati, il nostro fornitore può inviarci gli **stemmi delle squadre** e le **foto dei giocatori**. L'app li mostra così come li riceve, a scopo informativo: restano dei rispettivi titolari, non sono il nostro marchio e non indicano alcun legame con le squadre o con i giocatori.
+
+Alcuni testi delle pagine delle partite sono adattati da **Palermo Calcio Wiki** e sono disponibili con licenza [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.it), come indicato accanto a ciascuno.
+
+Il tasto *Condividi* della pagina di una partita crea un'immagine di quello che vedi in quel momento, compresi gli stemmi e le foto, se ci sono. Puoi condividerla per uso personale e non commerciale.
 
 Il codice, la grafica originale, i testi e il nome "Rosanero" così come usato nell'app appartengono a **Vincenzo Stira**. Ti concediamo una licenza personale, non esclusiva, non trasferibile e revocabile per usare l'app secondo questi termini.
 
@@ -91,24 +98,30 @@ Se vedi sulla bacheca qualcosa di inappropriato, scrivi a [support@rosanero.app]
 
 Puoi chiederci in qualsiasi momento di rimuovere le tue richieste, anche dopo aver eliminato l'account. I dettagli sono nella pagina [Eliminazione account](/delete-account/).
 
-<h2 id="sez-9">9. Disponibilità del servizio</h2>
+<h2 id="sez-9">9. Il voto dei tifosi</h2>
+
+Nella pagina di ogni partita del Palermo puoi votare il **pronostico** e il **migliore in campo**, e giocare a *Indovina l'undici*. È un gioco **gratuito** e solo per divertimento: **non si vince nulla**, non si paga nulla e non ha niente a che fare con le scommesse. I risultati riportano le opinioni di chi ha votato e non hanno alcun valore ufficiale o statistico.
+
+Per votare serve un account. Ogni account ha un voto per ciascun sondaggio, che puoi cambiare finché il sondaggio è aperto. Non usare più account né sistemi automatici per alterare i risultati: in quel caso possiamo annullare i voti interessati e, nei casi gravi, sospendere l'account (§ 4). Come trattiamo i dati dei voti lo spiega l'[Informativa sulla privacy](/privacy/) (§ 3.8).
+
+<h2 id="sez-10">10. Disponibilità del servizio</h2>
 
 L'app è offerta **"così com'è"**. Non garantiamo che sia sempre disponibile, priva di errori o compatibile con ogni dispositivo, e possiamo modificarne, sospenderne o interromperne funzioni — o il servizio nel suo complesso — anche senza preavviso, dandone informazione quando possibile. Alcune funzioni dipendono da servizi di terzi (Apple, Google, YouTube, FeedbackThread, il fornitore di hosting) e possono risentirne.
 
-<h2 id="sez-10">10. Responsabilità</h2>
+<h2 id="sez-11">11. Responsabilità</h2>
 
 Nei limiti consentiti dalla legge, non rispondiamo dei danni indiretti o consequenziali derivanti dall'uso o dal mancato uso dell'app, né dell'inesattezza dei dati sportivi.
 
 Nulla in questi termini esclude o limita la nostra responsabilità per dolo o colpa grave, per danni alla persona, né i **diritti inderogabili che ti spettano come consumatore** ai sensi del Codice del consumo (d.lgs. 206/2005) e delle altre norme applicabili.
 
-<h2 id="sez-11">11. Modifiche ai termini</h2>
+<h2 id="sez-12">12. Modifiche ai termini</h2>
 
 Possiamo aggiornare questi termini. La data in cima indica l'ultima versione; se le modifiche saranno sostanziali te lo segnaleremo nell'app. Continuare a usare l'app dopo l'aggiornamento significa accettarlo.
 
-<h2 id="sez-12">12. Legge applicabile e foro</h2>
+<h2 id="sez-13">13. Legge applicabile e foro</h2>
 
 Questi termini sono regolati dalla **legge italiana**. Se sei un consumatore, resta ferma la competenza del foro del luogo in cui risiedi o hai il domicilio e l'applicazione delle norme più favorevoli previste dall'ordinamento del tuo paese di residenza nell'Unione europea. In ogni altro caso il foro competente è quello di Palermo.
 
-<h2 id="sez-13">13. Contatti</h2>
+<h2 id="sez-14">14. Contatti</h2>
 
 [support@rosanero.app](mailto:support@rosanero.app)

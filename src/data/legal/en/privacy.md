@@ -31,7 +31,7 @@ No Data Protection Officer has been appointed, as the conditions requiring one d
 
 <h2 id="sez-2">2. You can use Rosanero without an account</h2>
 
-Matches, results, standings, the fans' vote results and the Community's videos are browsable **without signing up**, and the suggestions board works without an account too. If you do not create an account we process no identifying data: only the technical and diagnostic data described in § 3.3, the push notification registration (§ 3.6), the technical information needed to deliver content to you, what you send us on the board if you use it (§ 3.4) and, if you watch the Community's videos, the data YouTube collects (§ 3.7).
+Matches, results, standings, the fans' vote results and the Community's videos are browsable **without signing up**, and the suggestions board works without an account too. If you do not create an account we process no identifying data: only the technical and diagnostic data described in § 3.3, the push notification registration (§ 3.6), the technical information needed to deliver content to you, what you send us on the board if you use it (§ 3.4), if you watch the Community's videos the data YouTube collects (§ 3.7) and, when the app shows crests and photos, the technical data our provider's image server receives (§ 3.9).
 
 <h2 id="sez-3">3. What we process</h2>
 
@@ -123,6 +123,10 @@ On each Palermo match's page you can vote on the **prediction** and the **man of
 
 With *Avvisami* you can ask, match by match, to be told when the line-ups are out or the vote opens. The reminder belongs to the **app installation** (§ 3.6), not to the account: we keep the match and the reminders you asked for, and delete them when the match is over.
 
+### 3.9 Team crests and player photos
+
+When the app shows team crests or player photos, it downloads them **straight from our sports data provider's image server**, API-Sports (`media.api-sports.io`). As with any image downloaded from the internet, that server receives your **IP address** and the technical information of the request, such as the kind of device and system. We send it no other data about you, and no account is needed. The app keeps the images it has already downloaded on the device, so as not to download them every time.
+
 <h2 id="sez-4">4. Why we process it, and on what legal basis</h2>
 
 <div class="table-wrap">
@@ -161,6 +165,7 @@ We do not sell your data and do not share it for third-party marketing. The foll
 - **Apple (Apple Push Notification service)**, for delivering push notifications to the iPhone;
 - **FeedbackThread**, for the suggestions board, private replies and their notifications;
 - **Google (YouTube)**, for the Community's videos: our server uses its API Services for the videos' public data, while the player and the pictures come straight from YouTube, which processes the data it collects as an independent controller (§ 3.7);
+- **API-Sports**, our sports data provider, whose server the app downloads crests and player photos from, and which receives the IP address and the technical information of the request (§ 3.9);
 - the **hosting provider** of the infrastructure the service runs on.
 
 Other users of the app see the requests we approve on the board (§ 3.4).

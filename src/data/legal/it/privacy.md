@@ -29,7 +29,7 @@ Non è stato nominato un responsabile della protezione dei dati (DPO), non ricor
 
 <h2 id="sez-2">2. Puoi usare Rosanero senza account</h2>
 
-Partite, risultati, classifiche, i risultati del voto dei tifosi e i video della Community sono consultabili **senza registrarsi**, e anche la bacheca dei suggerimenti funziona senza account. Se non crei un account non trattiamo alcun dato identificativo: restano solo i dati tecnici e diagnostici descritti al § 3.3, la registrazione per le notifiche push (§ 3.6), le informazioni tecniche necessarie a consegnarti i contenuti, se usi la bacheca ciò che ci invii lì (§ 3.4) e, se guardi i video della Community, i dati che raccoglie YouTube (§ 3.7).
+Partite, risultati, classifiche, i risultati del voto dei tifosi e i video della Community sono consultabili **senza registrarsi**, e anche la bacheca dei suggerimenti funziona senza account. Se non crei un account non trattiamo alcun dato identificativo: restano solo i dati tecnici e diagnostici descritti al § 3.3, la registrazione per le notifiche push (§ 3.6), le informazioni tecniche necessarie a consegnarti i contenuti, se usi la bacheca ciò che ci invii lì (§ 3.4), se guardi i video della Community i dati che raccoglie YouTube (§ 3.7) e, quando l'app mostra stemmi e foto, i dati tecnici che riceve il server di immagini del nostro fornitore (§ 3.9).
 
 <h2 id="sez-3">3. Quali dati trattiamo</h2>
 
@@ -121,6 +121,10 @@ Nella pagina di ogni partita del Palermo puoi votare il **pronostico**, il **mig
 
 Con *Avvisami* puoi chiedere, partita per partita, di essere avvisato quando escono le formazioni o si apre il voto. L'avviso è legato all'**installazione dell'app** (§ 3.6), non all'account: conserviamo la partita e gli avvisi che hai chiesto, e li cancelliamo quando la partita finisce.
 
+### 3.9 Stemmi e foto dei giocatori
+
+Quando l'app mostra gli stemmi delle squadre o le foto dei giocatori, li scarica **direttamente dal server di immagini del nostro fornitore di dati sportivi**, API-Sports (`media.api-sports.io`). Come per qualsiasi immagine scaricata da internet, quel server riceve l'**indirizzo IP** e le informazioni tecniche della richiesta, per esempio il tipo di dispositivo e di sistema. Non gli inviamo altri dati che ti riguardino, e non serve un account. L'app conserva le immagini già scaricate sul dispositivo, per non scaricarle ogni volta.
+
 <h2 id="sez-4">4. Perché trattiamo questi dati e su quale base giuridica</h2>
 
 <div class="table-wrap">
@@ -159,6 +163,7 @@ Non vendiamo i tuoi dati e non li cediamo per finalità di marketing di terzi. L
 - **Apple (Apple Push Notification service)**, per consegnare le notifiche push sull'iPhone;
 - **FeedbackThread**, per la bacheca dei suggerimenti, le risposte private e le loro notifiche;
 - **Google (YouTube)**, per i video della Community: il nostro server ne usa i servizi API per i dati pubblici dei video, mentre il player e le immagini arrivano direttamente da YouTube, che tratta come titolare autonomo i dati che raccoglie (§ 3.7);
+- **API-Sports**, il nostro fornitore di dati sportivi, dal cui server l'app scarica stemmi e foto dei giocatori, che riceve l'indirizzo IP e le informazioni tecniche della richiesta (§ 3.9);
 - il **fornitore di hosting** dell'infrastruttura su cui gira il servizio.
 
 Gli altri utenti dell'app vedono le richieste che approviamo sulla bacheca (§ 3.4).

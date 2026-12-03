@@ -2,7 +2,7 @@
 title: Privacy Policy
 description: What personal data the Rosanero app processes, why, and what rights you have.
 eyebrow: Legal · Privacy
-updated: 2026-11-30
+updated: 2026-12-04
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Data controller" }
@@ -64,7 +64,7 @@ Distributed builds of the app include Google's **Firebase Crashlytics** and **Fi
 
 Analytics is on from installation. You can turn it off whenever you like, on iPhone and on Android, under *Settings → Privacy → Share usage statistics*: while it is off the app sends nothing more to Analytics, and the identifier kept on the device is reset, so if you turn it back on it starts again with a new one, not linked to the previous one. Crashlytics has no switch: you can object to crash reports by writing to us too.
 
-We do not collect the advertising identifier: on Android it is disabled, on iPhone the app does not ask for tracking permission. We do not use this data for advertising and do not combine it with your account data. We also use it to pick who receives some announcements (§ 3.6), only if you left *Share usage statistics* on and turned *App news* on. Internal development builds do not configure Firebase and send nothing.
+We do not collect the advertising identifier: on Android it is disabled, on iPhone the app does not ask for tracking permission. We do not use it to show you advertising, ours or anyone else's, and do not combine it with your account data. We also use it to pick who receives some *App news* announcements (§ 3.6), which are our own promotional messages about the app, only if you left *Share usage statistics* on and turned *App news* on: this is the use the App Store's privacy labels call "Developer's Advertising or Marketing". Internal development builds do not configure Firebase and send nothing.
 
 ### 3.4 Suggestions board
 
@@ -113,7 +113,7 @@ In the *Community* tab you find public YouTube videos picked from the channels w
 - **What our server reads.** Only public data about the videos of the channels we follow: title, thumbnail, duration, publication date, the channel's name and picture. We keep it for 30 days at most, then refresh it from YouTube or delete it. We do not ask you to sign in to YouTube, we do not access your YouTube or Google account, and we receive no data about you from YouTube.
 - **Thumbnails and channel pictures.** The app downloads them directly from YouTube's servers, which receive, as for any image downloaded from the internet, the IP address and the technical information of the request.
 - **The player is YouTube's.** Videos are watched only in YouTube's official player, which the app opens inside itself, in a web view. Before the first video the app asks you, only once, to accept the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy): your choice stays on the device and, until you accept, the player is not loaded. When you watch a video, the data is collected and processed by **Google, as an independent controller**, under its policy: for example the IP address and information about the device and how you use the player.
-- **YouTube's cookies and ads.** The player may store and read **cookies and similar technologies** on the device, in the space the app keeps for web pages, where they stay until you delete the app. YouTube may show **content and advertisements** of its choosing in the player: they are not ours. The app shows no advertising and earns nothing from the videos.
+- **YouTube's cookies and ads.** The player may store and read **cookies and similar technologies** on the device, in the space the app keeps for web pages, where they stay until you delete the app. YouTube may show **content and advertisements** of its choosing in the player: they are not ours. The app shows no advertising and earns nothing from the videos. This is why the App Store's privacy labels also list "Third-Party Advertising" among the purposes of some data (advertising data, coarse location, identifiers, product interaction): it is what YouTube may collect in the player, not us.
 - **What we know.** We do not receive which videos you watch or for how long. So that you can resume a video where you left it, from the *Continua a guardare* card too, the app keeps, **on your device only**, where you stopped each video (the video's identifier, title, thumbnail and channel, the second and the dates) for **30 days at most**: it never leaves the device, and you can delete it under *Settings → Privacy → Clear Video History*, or by deleting the app. A video watched to the end, or no longer in the section, is no longer kept. With Analytics (§ 3.3), unless you turned it off, the app records only that you opened a video, with its category and channel, and whether you opened it on YouTube, with its channel, or shared it: never the title, nor which video.
 - **Outside the app.** If you open a video on YouTube you move to the YouTube app or the browser, where YouTube's rules apply.
 

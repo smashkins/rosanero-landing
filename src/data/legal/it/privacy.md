@@ -2,7 +2,7 @@
 title: Informativa sulla privacy
 description: Quali dati personali tratta l'app Rosanero, perché, e quali diritti hai.
 eyebrow: Legale · Privacy
-updated: 2026-11-30
+updated: 2026-12-04
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Titolare del trattamento" }
@@ -62,7 +62,7 @@ Le versioni distribuite dell'app includono **Firebase Crashlytics** e **Firebase
 
 Analytics è attivo dall'installazione. Puoi spegnerlo quando vuoi, su iPhone e su Android, in *Impostazioni → Privacy → Condividi statistiche d'uso*: da spento l'app non invia più nulla ad Analytics e l'identificativo salvato sul dispositivo viene azzerato, quindi se lo riaccendi riparte con uno nuovo, non collegato al precedente. Crashlytics non ha un interruttore: anche alle segnalazioni di crash puoi opporti scrivendoci.
 
-Non raccogliamo l'identificativo pubblicitario: su Android è disattivato, su iPhone l'app non chiede il permesso di tracciamento. Non usiamo questi dati per pubblicità e non li incrociamo con i dati del tuo account. Li usiamo anche per scegliere a chi inviare alcuni annunci (§ 3.6), solo se hai lasciato attivo *Condividi statistiche d'uso* e attivato *Novità dall'app*. Le build di sviluppo interne non configurano Firebase e non inviano nulla.
+Non raccogliamo l'identificativo pubblicitario: su Android è disattivato, su iPhone l'app non chiede il permesso di tracciamento. Non li usiamo per mostrarti pubblicità, nostra o di altri, e non li incrociamo con i dati del tuo account. Li usiamo anche per scegliere a chi inviare alcuni annunci di *Novità dall'app* (§ 3.6), cioè comunicazioni promozionali nostre sull'app, solo se hai lasciato attivo *Condividi statistiche d'uso* e attivato *Novità dall'app*: è l'uso che le schede sulla privacy dell'App Store chiamano «pubblicità o marketing dello sviluppatore». Le build di sviluppo interne non configurano Firebase e non inviano nulla.
 
 ### 3.4 Bacheca dei suggerimenti
 
@@ -111,7 +111,7 @@ Nella scheda *Community* trovi video pubblici di YouTube scelti tra i canali che
 - **Cosa legge il nostro server.** Solo dati pubblici sui video dei canali che seguiamo: titolo, miniatura, durata, data di pubblicazione, nome e immagine del canale. Li conserviamo al massimo 30 giorni, poi li aggiorniamo da YouTube o li cancelliamo. Non ti chiediamo di accedere a YouTube, non accediamo al tuo account YouTube o Google e non riceviamo da YouTube alcun dato che ti riguardi.
 - **Miniature e immagini dei canali.** L'app le scarica direttamente dai server di YouTube, che ricevono, come per qualsiasi immagine scaricata da internet, l'indirizzo IP e le informazioni tecniche della richiesta.
 - **Il player è quello di YouTube.** I video si guardano solo nel player ufficiale di YouTube, che l'app apre al suo interno, in una vista web. Prima del primo video l'app ti chiede, una volta sola, di accettare i [Termini di servizio di YouTube](https://www.youtube.com/t/terms) e l'[Informativa sulla privacy di Google](https://policies.google.com/privacy): la tua scelta resta sul dispositivo e, finché non accetti, il player non viene caricato. Quando guardi un video, i dati li raccoglie e li tratta **Google, come titolare autonomo**, secondo la sua informativa: per esempio l'indirizzo IP, le informazioni sul dispositivo e su come usi il player.
-- **Cookie e annunci di YouTube.** Il player può salvare e leggere **cookie e tecnologie simili** sul dispositivo, nello spazio che l'app riserva alle pagine web, dove restano finché non elimini l'app. Nel player YouTube può mostrare **contenuti e annunci pubblicitari** scelti da YouTube: non sono nostri. L'app non mostra pubblicità e non guadagna dai video.
+- **Cookie e annunci di YouTube.** Il player può salvare e leggere **cookie e tecnologie simili** sul dispositivo, nello spazio che l'app riserva alle pagine web, dove restano finché non elimini l'app. Nel player YouTube può mostrare **contenuti e annunci pubblicitari** scelti da YouTube: non sono nostri. L'app non mostra pubblicità e non guadagna dai video. Per questo le schede sulla privacy dell'App Store indicano anche la «pubblicità di terzi» tra gli scopi di alcuni dati (dati pubblicitari, posizione approssimativa, identificativi, interazioni con l'app): sono quelli che YouTube può raccogliere nel player, non noi.
 - **Cosa sappiamo noi.** Non riceviamo quali video guardi né per quanto tempo. Per farti riprendere un video da dove l'hai lasciato, anche dalla scheda *Continua a guardare*, l'app conserva **solo sul tuo dispositivo** il punto in cui hai interrotto ogni video (l'identificativo, il titolo, la miniatura e il canale del video, il secondo e le date) per **30 giorni al massimo**: non lascia mai il dispositivo, e puoi cancellarlo in *Impostazioni → Privacy → Cancella cronologia video*, oppure eliminando l'app. Un video guardato fino alla fine, o che non è più nella sezione, non viene più conservato. Con Analytics (§ 3.3), se non l'hai spento, l'app registra solo che hai aperto un video, con la sua categoria e il canale, e se l'hai aperto su YouTube, con il canale, o condiviso: mai il titolo, né quale video.
 - **Fuori dall'app.** Se apri un video su YouTube passi all'app di YouTube o al browser, dove valgono le regole di YouTube.
 

@@ -88,7 +88,7 @@ Every time it opens, even if you have not turned notifications on yet, the app r
 - the **platform** (iPhone or Android), the **notification token** Apple (on iPhone) or Google (on Android, through FCM) assigns to the app on that device, the app's identifier and, on iPhone, the APNs environment the token belongs to (test or production);
 - the **club** you get notifications for;
 - the **language** of the notifications, one of the app's, taken from the device's;
-- the **app version**;
+- the **app version** and the **store it was installed from** (App Store, TestFlight, Google Play or other), to tell you when a newer one is out;
 - the **notification permission status** (for example granted, denied or not asked yet);
 - your **preferences**: which types of notifications you want to get;
 - the **date and time of the last registration**;
@@ -97,6 +97,8 @@ Every time it opens, even if you have not turned notifications on yet, the app r
 For every notification sent we also record the delivery outcome (for example sent, expired or refused by Apple or Google). To prevent abuse the server uses the request's **IP address** in memory only, for as long as it takes to limit repeated requests.
 
 We use this data only for notifications, and we send them to you only if you have granted the permission and left that type on. Apple, on iPhone, and Google, on Android, receive the token and the content of the notification, not your name or your email. On Android every notification goes through Firebase Cloud Messaging; on iPhone only some announcements do (see below).
+
+If *App news* is on, when a new version is out we tell you with a notification and, if after 7 days the app still reports the older version, with a single reminder.
 
 Notifications of **private replies** (§ 3.4) are sent by **FeedbackThread**: through APNs on iPhone, through Firebase Cloud Messaging on Android. If you have granted the permission and leave *Replies to your feedback* on under *Settings → Notifications*, the app gives FeedbackThread the phone's notification token, linked to its anonymous identity; on Android it does so only after you have opened the suggestions board at least once. The notification only says that a reply has arrived, never its text, which you read in the app. If you turn that switch off, the app asks FeedbackThread to delete the token; on iPhone it also asks when you sign out or delete your account, while on Android the token stays tied to the installation (§ 3.4) and stops working if you uninstall the app.
 

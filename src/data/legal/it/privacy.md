@@ -86,7 +86,7 @@ A ogni apertura, anche se non hai ancora attivato le notifiche, l'app registra l
 - la **piattaforma** (iPhone o Android), il **token per le notifiche** che Apple (su iPhone) o Google (su Android, con FCM) assegna all'app su quel dispositivo, l'identificativo dell'app e, su iPhone, l'ambiente APNs a cui appartiene il token (di test o di produzione);
 - la **squadra** di cui ricevi le notifiche;
 - la **lingua** delle notifiche, tra quelle dell'app, ricavata da quella del dispositivo;
-- la **versione dell'app**;
+- la **versione dell'app** e lo **store da cui è stata installata** (App Store, TestFlight, Google Play o altro), per avvisarti quando ne esce una più recente;
 - lo **stato del permesso** per le notifiche (per esempio concesso, negato o non ancora chiesto);
 - le tue **preferenze**: quali tipi di notifiche vuoi ricevere;
 - la **data e l'ora dell'ultima registrazione**;
@@ -95,6 +95,8 @@ A ogni apertura, anche se non hai ancora attivato le notifiche, l'app registra l
 Per ogni notifica inviata registriamo anche l'esito della consegna (per esempio inviata, scaduta o rifiutata da Apple o da Google). Per prevenire abusi il server usa l'**indirizzo IP** della richiesta solo in memoria, per il tempo necessario a limitare le richieste ripetute.
 
 Usiamo questi dati solo per le notifiche, e te le inviamo solo se hai concesso il permesso e hai lasciato attivo quel tipo. Apple, su iPhone, e Google, su Android, ricevono il token e il contenuto della notifica, non il tuo nome né la tua email. Su Android tutte le notifiche passano da Firebase Cloud Messaging; su iPhone solo alcuni annunci (vedi sotto).
+
+Se hai attivato *Novità dall'app*, quando esce una nuova versione ti avvisiamo con una notifica e, se dopo 7 giorni l'app risulta ancora alla versione precedente, con un solo promemoria.
 
 Le notifiche delle **risposte private** (§ 3.4) le invia **FeedbackThread**: su iPhone attraverso APNs, su Android attraverso Firebase Cloud Messaging. Se hai concesso il permesso e lasci attivo *Risposte ai tuoi suggerimenti* in *Impostazioni → Notifiche*, l'app comunica a FeedbackThread il token per le notifiche del telefono, collegato alla sua identità anonima; su Android lo fa solo dopo che hai aperto almeno una volta la bacheca dei suggerimenti. La notifica dice solo che è arrivata una risposta, mai il suo testo, che leggi nell'app. Se spegni quell'interruttore l'app chiede a FeedbackThread di cancellare il token; su iPhone lo chiede anche quando esci dall'account o lo elimini, mentre su Android il token resta collegato all'installazione (§ 3.4) e smette di funzionare se disinstalli l'app.
 

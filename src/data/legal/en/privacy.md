@@ -2,7 +2,7 @@
 title: Privacy Policy
 description: What personal data the Rosanero app processes, why, and what rights you have.
 eyebrow: Legal · Privacy
-updated: 2026-12-04
+updated: 2026-12-09
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Data controller" }
@@ -121,13 +121,29 @@ In the *Community* tab you find public YouTube videos picked from the channels w
 
 ### 3.8 The fans' vote and match reminders
 
-On each Palermo match's page you can vote on the **prediction** and the **man of the match**, and play *Indovina l'undici* (guess the starting eleven). Voting needs an account: for each vote we keep your **account identifier**, the **match**, the **kind of vote**, **your choice** (for *Indovina l'undici*, the line-up you picked) and the **date**. Others see only totals and percentages, never who voted for what. Votes are kept for as long as the account exists, for the season's figures: if you delete your account, your votes are deleted and taken out of the totals.
+On each Palermo match's page you can vote on the **prediction** and the **man of the match**, and play *Indovina l'undici* (guess the starting eleven). Voting needs an account and, on iPhone, your fan profile (§ 3.10): for each vote we keep your **account identifier**, the **match**, the **kind of vote**, **your choice** (for *Indovina l'undici*, the line-up you picked) and the **date**. Others see only totals and percentages, never who voted for what. Votes are kept for as long as the account exists, for the season's figures: if you delete your account, your votes are deleted and taken out of the totals.
 
 With *Avvisami* you can ask, match by match, to be told when the line-ups are out or the vote opens. The reminder belongs to the **app installation** (§ 3.6), not to the account: we keep the match and the reminders you asked for, and delete them when the match is over.
 
 ### 3.9 Team crests and player photos
 
 When the app shows team crests or player photos, it downloads them **straight from our sports data provider's image server**, API-Sports (`media.api-sports.io`). As with any image downloaded from the internet, that server receives your **IP address** and the technical information of the request, such as the kind of device and system. We send it no other data about you, and no account is needed. The app keeps the images it has already downloaded on the device, so as not to download them every time.
+
+### 3.10 Your fan profile
+
+On iPhone, with an account you can join the **fans' game**: you choose a **nickname** and an **avatar**, accept *Le regole della Curva* (the rules of the Curva) and confirm that you are at least 14. The app offers it after you sign in, from your fan page and before a vote (§ 3.8). For each account we keep:
+
+- the **nickname**, which you choose among letters, digits, `_` and `.`. An automatic check refuses those already taken, reserved ones (for example the names of clubs, leagues and the app) and offensive ones. You can change it once every 30 days: after a change we hold your previous nickname for 30 days, so that nobody else takes it;
+- the **avatar**: the style you pick among those we offer, the text it is drawn from (the nickname you had when you picked it, which stays even if you later change your nickname) and any options, such as the background colour. You upload no image: our server draws the picture, with the open-source DiceBear library, and no outside service is involved;
+- the **version of the rules of the Curva** you accepted, and when you accepted it;
+- your **confirmation that you are at least 14**, and when you gave it (§ 11);
+- the date the profile was created and that of the last nickname change.
+
+**Who sees it.** Today only you see your nickname and avatar, on your fan page: no part of the app shows them to other users. Someone choosing a nickname can only learn that it is already taken, not by whom. The rules of the Curva describe it as public: before others can see it, we will update this policy.
+
+**Your matches.** The fan page also shows the games of the current matches and those you took part in during the season, with your choices and how they turned out. We work them out from the votes we already keep (§ 3.8), without collecting any other data.
+
+The profile is kept for as long as the account exists and is deleted with it (§ 9). With Analytics (§ 3.3), unless you turned it off, the app records only that you joined the game or put it off, from which screen and with which avatar style, and when you change your nickname or avatar: never the nickname.
 
 <h2 id="sez-4">4. Why we process it, and on what legal basis</h2>
 
@@ -144,6 +160,7 @@ When the app shows team crests or player photos, it downloads them **straight fr
 | Inviting you to the beta and writing to you during the test | § 3.5 | Consent — (a) |
 | Sending you the push notifications you turned on | § 3.6 | Legitimate interest — (f) |
 | Collecting and showing the fans' vote; sending you the *Avvisami* reminders | § 3.8 | Performance of a contract — (b) |
+| Creating and running your fan profile; showing you the games you take part in | § 3.10 | Performance of a contract — (b) |
 | Picking, by how the app is used, who receives some announcements | § 3.3, § 3.6 | Legitimate interest — (f) |
 
 </div>
@@ -182,6 +199,7 @@ Some of the providers listed above are based in the United States. Where this in
 
 - **Account data**: for as long as the account exists. If you delete it, the data attached to it is deleted with it (see § 9). It then remains only in the nightly database backups, kept on the same server: we delete those older than 7 days, so within 10 days no trace of it remains.
 - **Votes** (§ 3.8): for as long as the account exists; if you delete it, they are deleted with it.
+- **Fan profile** (§ 3.10): for as long as the account exists; if you delete it, the profile is deleted with it and your nickname is free again at once. After a change, your previous nickname is held for 30 days.
 - ***Avvisami* reminders** (§ 3.8): until the match is over.
 - **Sessions**: until they expire or you sign out.
 - **Verification codes**: 10 minutes, as long as they are valid.
@@ -194,7 +212,7 @@ Some of the providers listed above are based in the United States. Where this in
 
 <h2 id="sez-9">9. Deleting your account</h2>
 
-You can delete your account **from inside the app**, under *Settings → Delete Account*. Deletion is immediate: it removes your profile, your linked identities, your sessions and your votes, unlinks your devices' push notification registrations from the account, revokes the authorisation you granted to Apple if you had signed in with Apple, and the app signs you out, removing the session token from your device. It is **irreversible**.
+You can delete your account **from inside the app**, under *Settings → Delete Account*. Deletion is immediate: it removes your profile, your linked identities, your sessions, your votes and your fan profile (§ 3.10), unlinks your devices' push notification registrations from the account, revokes the authorisation you granted to Apple if you had signed in with Apple, and the app signs you out, removing the session token from your device. It is **irreversible**.
 
 It does not delete: the requests approved on the board, which we remove if you ask us to, even without deleting the account; Firebase data, which is not linked to the account; the push notification registrations, which stay anonymous, so you keep getting the notifications you turned on (§ 3.6); your emails with support; the database backups, where the data stays for at most 10 days. Retention periods are in § 8. Step-by-step instructions, including for people who no longer have the app, are on the [Account deletion](/en/delete-account/) page.
 
@@ -208,7 +226,7 @@ You also have the right to lodge a **complaint with the Italian Data Protection 
 
 <h2 id="sez-11">11. Children</h2>
 
-The app is not intended for children under 14 and we do not knowingly collect their data. If you believe a child has given us personal data, write to [support@rosanero.app](mailto:support@rosanero.app) and we will delete it.
+The app is not intended for children under 14 and we do not knowingly collect their data. To join the fans' game (§ 3.10) we ask you to confirm that you are at least 14; we do not check age in any other way. If you believe a child has given us personal data, write to [support@rosanero.app](mailto:support@rosanero.app) and we will delete it.
 
 <h2 id="sez-12">12. Changes to this policy</h2>
 

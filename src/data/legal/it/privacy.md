@@ -2,7 +2,7 @@
 title: Informativa sulla privacy
 description: Quali dati personali tratta l'app Rosanero, perché, e quali diritti hai.
 eyebrow: Legale · Privacy
-updated: 2026-12-04
+updated: 2026-12-09
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Titolare del trattamento" }
@@ -119,13 +119,29 @@ Nella scheda *Community* trovi video pubblici di YouTube scelti tra i canali che
 
 ### 3.8 Il voto dei tifosi e gli avvisi delle partite
 
-Nella pagina di ogni partita del Palermo puoi votare il **pronostico**, il **migliore in campo** e giocare a *Indovina l'undici*. Per votare serve un account: per ogni voto conserviamo l'**identificativo del tuo account**, la **partita**, il **tipo di voto**, la **tua scelta** (per *Indovina l'undici*, la formazione che hai scelto) e la **data**. Gli altri vedono solo i totali e le percentuali, mai chi ha votato cosa. I voti restano finché l'account esiste, per i numeri della stagione: se elimini l'account, i tuoi voti vengono cancellati e tolti dai totali.
+Nella pagina di ogni partita del Palermo puoi votare il **pronostico**, il **migliore in campo** e giocare a *Indovina l'undici*. Per votare serve un account e, su iPhone, il profilo da tifoso (§ 3.10): per ogni voto conserviamo l'**identificativo del tuo account**, la **partita**, il **tipo di voto**, la **tua scelta** (per *Indovina l'undici*, la formazione che hai scelto) e la **data**. Gli altri vedono solo i totali e le percentuali, mai chi ha votato cosa. I voti restano finché l'account esiste, per i numeri della stagione: se elimini l'account, i tuoi voti vengono cancellati e tolti dai totali.
 
 Con *Avvisami* puoi chiedere, partita per partita, di essere avvisato quando escono le formazioni o si apre il voto. L'avviso è legato all'**installazione dell'app** (§ 3.6), non all'account: conserviamo la partita e gli avvisi che hai chiesto, e li cancelliamo quando la partita finisce.
 
 ### 3.9 Stemmi e foto dei giocatori
 
 Quando l'app mostra gli stemmi delle squadre o le foto dei giocatori, li scarica **direttamente dal server di immagini del nostro fornitore di dati sportivi**, API-Sports (`media.api-sports.io`). Come per qualsiasi immagine scaricata da internet, quel server riceve l'**indirizzo IP** e le informazioni tecniche della richiesta, per esempio il tipo di dispositivo e di sistema. Non gli inviamo altri dati che ti riguardino, e non serve un account. L'app conserva le immagini già scaricate sul dispositivo, per non scaricarle ogni volta.
+
+### 3.10 Il profilo da tifoso
+
+Su iPhone, con un account puoi entrare nel **gioco dei tifosi**: scegli un **nickname** e un **avatar**, accetti *Le regole della Curva* e confermi di avere almeno 14 anni. L'app te lo propone dopo l'accesso, dalla tua pagina del tifoso e prima di un voto (§ 3.8). Per ogni account conserviamo:
+
+- il **nickname**, che scegli tu tra lettere, numeri, `_` e `.`. Un controllo automatico rifiuta quelli già presi, quelli riservati (per esempio i nomi dei club, delle leghe e dell'app) e quelli offensivi. Puoi cambiarlo una volta ogni 30 giorni: dopo un cambio teniamo da parte per 30 giorni il nickname precedente, perché nessun altro lo prenda;
+- l'**avatar**: lo stile che scegli tra quelli che offriamo, il testo da cui è disegnato (il nickname che avevi quando l'hai scelto, che resta anche se poi cambi nickname) ed eventuali opzioni, come il colore di sfondo. Non carichi alcuna immagine: il disegno lo crea il nostro server, con la libreria open source DiceBear, senza servizi esterni;
+- la **versione delle regole della Curva** che hai accettato e il momento in cui l'hai fatto;
+- la **conferma di avere almeno 14 anni** e il momento in cui l'hai data (§ 11);
+- la data di creazione del profilo e quella dell'ultimo cambio di nickname.
+
+**Chi lo vede.** Oggi il nickname e l'avatar li vedi solo tu, nella tua pagina del tifoso: nessuna parte dell'app li mostra agli altri utenti. Chi sceglie un nickname può solo sapere che è già preso, non da chi. Le regole della Curva lo descrivono come pubblico: prima che gli altri possano vederlo aggiorneremo questa informativa.
+
+**Le tue partite.** La pagina del tifoso mostra anche i giochi delle partite in corso e quelli a cui hai partecipato nella stagione, con le tue scelte e il loro esito. Li ricaviamo dai voti che già conserviamo (§ 3.8), senza raccogliere altri dati.
+
+Il profilo resta finché l'account esiste e viene cancellato con l'account (§ 9). Con Analytics (§ 3.3), se non l'hai spento, l'app registra solo che sei entrato nel gioco o hai rimandato, da quale schermata e con quale stile di avatar, e quando cambi nickname o avatar: mai il nickname.
 
 <h2 id="sez-4">4. Perché trattiamo questi dati e su quale base giuridica</h2>
 
@@ -142,6 +158,7 @@ Quando l'app mostra gli stemmi delle squadre o le foto dei giocatori, li scarica
 | Invitarti alla beta e scriverti durante il test | § 3.5 | Consenso — lett. a) |
 | Inviarti le notifiche push che hai attivato | § 3.6 | Legittimo interesse — lett. f) |
 | Raccogliere e mostrare il voto dei tifosi; inviarti gli avvisi *Avvisami* | § 3.8 | Esecuzione del contratto — lett. b) |
+| Creare e gestire il tuo profilo da tifoso; mostrarti i giochi a cui partecipi | § 3.10 | Esecuzione del contratto — lett. b) |
 | Scegliere, in base all'uso dell'app, a chi inviare alcuni annunci | § 3.3, § 3.6 | Legittimo interesse — lett. f) |
 
 </div>
@@ -180,6 +197,7 @@ Alcuni dei fornitori sopra elencati hanno sede negli Stati Uniti. Quando ciò co
 
 - **Dati dell'account**: finché l'account esiste. Se lo elimini, i dati collegati vengono cancellati insieme a esso (vedi § 9). Restano solo nei backup notturni del database, conservati sullo stesso server: cancelliamo quelli più vecchi di 7 giorni, quindi entro 10 giorni non ne resta traccia.
 - **Voti** (§ 3.8): finché l'account esiste; se lo elimini, vengono cancellati con l'account.
+- **Profilo da tifoso** (§ 3.10): finché l'account esiste; se lo elimini, viene cancellato con l'account e il tuo nickname torna subito disponibile. Dopo un cambio, il nickname precedente resta da parte per 30 giorni.
 - **Avvisi *Avvisami*** (§ 3.8): fino alla fine della partita.
 - **Sessioni**: fino alla scadenza o alla disconnessione.
 - **Codici di verifica**: 10 minuti, il tempo della loro validità.
@@ -192,7 +210,7 @@ Alcuni dei fornitori sopra elencati hanno sede negli Stati Uniti. Quando ciò co
 
 <h2 id="sez-9">9. Cancellare l'account</h2>
 
-Puoi eliminare il tuo account **direttamente dall'app**, in *Impostazioni → Elimina account*. La cancellazione è immediata: rimuove il profilo, le identità collegate, le sessioni e i tuoi voti, scollega dall'account le registrazioni per le notifiche push dei tuoi dispositivi, revoca l'autorizzazione concessa ad Apple se avevi effettuato l'accesso con Apple, e l'app ti disconnette, rimuovendo il token di sessione dal dispositivo. È un'operazione **irreversibile**.
+Puoi eliminare il tuo account **direttamente dall'app**, in *Impostazioni → Elimina account*. La cancellazione è immediata: rimuove il profilo, le identità collegate, le sessioni, i tuoi voti e il tuo profilo da tifoso (§ 3.10), scollega dall'account le registrazioni per le notifiche push dei tuoi dispositivi, revoca l'autorizzazione concessa ad Apple se avevi effettuato l'accesso con Apple, e l'app ti disconnette, rimuovendo il token di sessione dal dispositivo. È un'operazione **irreversibile**.
 
 Non vengono cancellati: le richieste approvate sulla bacheca, che rimuoviamo se ce lo chiedi, anche senza eliminare l'account; i dati di Firebase, che non sono collegati all'account; le registrazioni per le notifiche push, che restano anonime, così continui a ricevere le notifiche che hai attivato (§ 3.6); le email scambiate con il supporto; i backup del database, dove i dati restano al massimo 10 giorni. I tempi sono al § 8. Le istruzioni passo per passo, anche per chi non ha più l'app, sono nella pagina [Eliminazione account](/delete-account/).
 
@@ -206,7 +224,7 @@ Hai inoltre diritto di proporre **reclamo al Garante per la protezione dei dati 
 
 <h2 id="sez-11">11. Minori</h2>
 
-L'app non è destinata a minori di 14 anni e non raccogliamo consapevolmente i loro dati. Se ritieni che un minore ci abbia fornito dati personali, scrivici a [support@rosanero.app](mailto:support@rosanero.app) e provvederemo alla cancellazione.
+L'app non è destinata a minori di 14 anni e non raccogliamo consapevolmente i loro dati. Per entrare nel gioco dei tifosi (§ 3.10) ti chiediamo di confermare di avere almeno 14 anni; non verifichiamo l'età in altro modo. Se ritieni che un minore ci abbia fornito dati personali, scrivici a [support@rosanero.app](mailto:support@rosanero.app) e provvederemo alla cancellazione.
 
 <h2 id="sez-12">12. Modifiche a questa informativa</h2>
 

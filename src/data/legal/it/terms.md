@@ -2,7 +2,7 @@
 title: Termini di servizio
 description: Le condizioni d'uso dell'app Rosanero.
 eyebrow: Legale · Termini
-updated: 2026-11-30
+updated: 2026-12-09
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Chi siamo, e cosa non siamo" }
@@ -13,7 +13,7 @@ toc:
   - { id: sez-6, label: "6. I contenuti" }
   - { id: sez-7, label: "7. I video di YouTube" }
   - { id: sez-8, label: "8. Suggerimenti e segnalazioni" }
-  - { id: sez-9, label: "9. Il voto dei tifosi" }
+  - { id: sez-9, label: "9. Il voto e il gioco dei tifosi" }
   - { id: sez-10, label: "10. Disponibilità del servizio" }
   - { id: sez-11, label: "11. Responsabilità" }
   - { id: sez-12, label: "12. Modifiche ai termini" }
@@ -98,11 +98,13 @@ Se vedi sulla bacheca qualcosa di inappropriato, scrivi a [support@rosanero.app]
 
 Puoi chiederci in qualsiasi momento di rimuovere le tue richieste, anche dopo aver eliminato l'account. I dettagli sono nella pagina [Eliminazione account](/delete-account/).
 
-<h2 id="sez-9">9. Il voto dei tifosi</h2>
+<h2 id="sez-9">9. Il voto e il gioco dei tifosi</h2>
 
 Nella pagina di ogni partita del Palermo puoi votare il **pronostico** e il **migliore in campo**, e giocare a *Indovina l'undici*. È un gioco **gratuito** e solo per divertimento: **non si vince nulla**, non si paga nulla e non ha niente a che fare con le scommesse. I risultati riportano le opinioni di chi ha votato e non hanno alcun valore ufficiale o statistico.
 
 Per votare serve un account. Ogni account ha un voto per ciascun sondaggio, che puoi cambiare finché il sondaggio è aperto. Non usare più account né sistemi automatici per alterare i risultati: in quel caso possiamo annullare i voti interessati e, nei casi gravi, sospendere l'account (§ 4). Come trattiamo i dati dei voti lo spiega l'[Informativa sulla privacy](/privacy/) (§ 3.8).
+
+Su iPhone, per giocare scegli un **nickname** e accetti *Le regole della Curva*, che l'app ti mostra prima di entrare e che fanno parte di questi termini. Il nickname non può offendere, discriminare o essere volgare, né farsi passare per il club, per un giocatore, per un'altra persona o per chi gestisce l'app, né contenere pubblicità, link o dati personali, tuoi o di altri. Se non rispetti le regole possiamo sostituire il tuo nickname con uno provvisorio o sospenderti dal gioco e, nei casi gravi, sospendere l'account (§ 4). Se le regole cambiano te le mostriamo di nuovo, e per continuare a giocare vanno accettate. Come trattiamo il nickname e l'avatar lo spiega l'[Informativa sulla privacy](/privacy/) (§ 3.10).
 
 <h2 id="sez-10">10. Disponibilità del servizio</h2>
 

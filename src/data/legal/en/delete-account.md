@@ -2,7 +2,7 @@
 title: Account deletion
 description: How to delete your Rosanero account from the app or by email, even without the app, and what gets deleted and what does not.
 eyebrow: Account deletion
-updated: 2026-11-30
+updated: 2026-12-09
 placeholder: false
 toc:
   - { id: in-app, label: From the app }
@@ -39,7 +39,8 @@ From the app, deletion is immediate; by email, it happens within 30 days. The fo
 - your **profile**: name, email address, whether the email was verified and, if you signed in with Google, the link to your profile picture;
 - your **linked identities** (Apple, Google, email and password), the tokens issued by Apple and Google, and the password hash;
 - your **sessions**, each with the IP address and user agent recorded when it was opened;
-- your **votes** (the prediction, the man of the match and *Indovina l'undici*), which are also taken out of the totals.
+- your **votes** (the prediction, the man of the match and *Indovina l'undici*), which are also taken out of the totals;
+- your **fan profile**, if you had created one: the nickname, the previous one too if you had changed it less than 30 days before, the avatar, the version of the rules of the Curva you had accepted and your confirmation that you are at least 14. The nickname becomes available to others at once.
 
 Also:
 

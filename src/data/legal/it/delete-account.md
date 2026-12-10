@@ -2,7 +2,7 @@
 title: Eliminazione account
 description: Come eliminare il tuo account Rosanero dall'app o via email, anche senza l'app, e cosa viene cancellato e cosa no.
 eyebrow: Eliminazione account
-updated: 2026-11-30
+updated: 2026-12-09
 placeholder: false
 toc:
   - { id: in-app, label: Dall'app }
@@ -39,7 +39,8 @@ Dall'app la cancellazione è immediata; via email avviene entro 30 giorni. Dai n
 - il **profilo**: nome, indirizzo email, stato di verifica dell'email e, se accedevi con Google, il link alla tua immagine del profilo;
 - le **identità collegate** (Apple, Google, email e password), i token rilasciati da Apple e Google e l'hash della password;
 - le **sessioni**, ciascuna con l'indirizzo IP e lo user agent registrati quando è stata aperta;
-- i tuoi **voti** (il pronostico, il migliore in campo e *Indovina l'undici*), che vengono anche tolti dai totali.
+- i tuoi **voti** (il pronostico, il migliore in campo e *Indovina l'undici*), che vengono anche tolti dai totali;
+- il tuo **profilo da tifoso**, se l'avevi creato: il nickname, anche quello precedente se l'avevi cambiato da meno di 30 giorni, l'avatar, la versione delle regole della Curva che avevi accettato e la conferma di avere almeno 14 anni. Il nickname torna subito disponibile per gli altri.
 
 Inoltre:
 

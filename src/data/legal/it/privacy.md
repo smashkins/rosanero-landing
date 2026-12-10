@@ -2,7 +2,7 @@
 title: Informativa sulla privacy
 description: Quali dati personali tratta l'app Rosanero, perché, e quali diritti hai.
 eyebrow: Legale · Privacy
-updated: 2026-12-09
+updated: 2026-12-10
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Titolare del trattamento" }
@@ -94,7 +94,7 @@ A ogni apertura, anche se non hai ancora attivato le notifiche, l'app registra l
 
 Per ogni notifica inviata registriamo anche l'esito della consegna (per esempio inviata, scaduta o rifiutata da Apple o da Google). Per prevenire abusi il server usa l'**indirizzo IP** della richiesta solo in memoria, per il tempo necessario a limitare le richieste ripetute.
 
-Usiamo questi dati solo per le notifiche, e te le inviamo solo se hai concesso il permesso e hai lasciato attivo quel tipo. Apple, su iPhone, e Google, su Android, ricevono il token e il contenuto della notifica, non il tuo nome né la tua email. Su Android tutte le notifiche passano da Firebase Cloud Messaging; su iPhone solo alcuni annunci (vedi sotto).
+Usiamo questi dati solo per le notifiche, e te le inviamo solo se hai concesso il permesso e hai lasciato attivo quel tipo. Fa eccezione il risultato del voto per il migliore in campo, che arriva a chi ha votato (§ 3.8). Apple, su iPhone, e Google, su Android, ricevono il token e il contenuto della notifica, non il tuo nome né la tua email. Su Android tutte le notifiche passano da Firebase Cloud Messaging; su iPhone solo alcuni annunci (vedi sotto).
 
 Se hai attivato *Novità dall'app*, quando esce una nuova versione ti avvisiamo con una notifica e, se dopo 7 giorni l'app risulta ancora alla versione precedente, con un solo promemoria.
 
@@ -121,7 +121,9 @@ Nella scheda *Community* trovi video pubblici di YouTube scelti tra i canali che
 
 Nella pagina di ogni partita del Palermo puoi votare il **pronostico**, il **migliore in campo** e giocare a *Indovina l'undici*. Per votare serve un account e, su iPhone, il profilo da tifoso (§ 3.10): per ogni voto conserviamo l'**identificativo del tuo account**, la **partita**, il **tipo di voto**, la **tua scelta** (per *Indovina l'undici*, la formazione che hai scelto) e la **data**. Gli altri vedono solo i totali e le percentuali, mai chi ha votato cosa. I voti restano finché l'account esiste, per i numeri della stagione: se elimini l'account, i tuoi voti vengono cancellati e tolti dai totali.
 
-Con *Avvisami* puoi chiedere, partita per partita, di essere avvisato quando escono le formazioni o si apre il voto. L'avviso è legato all'**installazione dell'app** (§ 3.6), non all'account: conserviamo la partita e gli avvisi che hai chiesto, e li cancelliamo quando la partita finisce.
+Quando si chiude il voto per il migliore in campo, a chi ha votato inviamo una notifica con il risultato e il giocatore che aveva scelto, se ha concesso il permesso per le notifiche. Per non riceverla, spegni le notifiche di Rosanero nelle impostazioni del telefono.
+
+Con *Avvisami* puoi chiedere di essere avvisato quando escono le formazioni o si apre il voto, per una partita o, su iPhone, per tutte, anche da *Impostazioni → Notifiche*. Se chiedi l'avviso per il voto e non hai ancora votato, ti inviamo anche un promemoria prima che si chiuda; per non mandarlo a chi ha già votato usiamo il collegamento con l'account (§ 3.6). L'avviso è legato all'**installazione dell'app** (§ 3.6), non all'account. La scelta per una partita la cancelliamo circa due giorni dopo; quella per tutte resta finché la spegni.
 
 ### 3.9 Stemmi e foto dei giocatori
 
@@ -198,7 +200,7 @@ Alcuni dei fornitori sopra elencati hanno sede negli Stati Uniti. Quando ciò co
 - **Dati dell'account**: finché l'account esiste. Se lo elimini, i dati collegati vengono cancellati insieme a esso (vedi § 9). Restano solo nei backup notturni del database, conservati sullo stesso server: cancelliamo quelli più vecchi di 7 giorni, quindi entro 10 giorni non ne resta traccia.
 - **Voti** (§ 3.8): finché l'account esiste; se lo elimini, vengono cancellati con l'account.
 - **Profilo da tifoso** (§ 3.10): finché l'account esiste; se lo elimini, viene cancellato con l'account e il tuo nickname torna subito disponibile. Dopo un cambio, il nickname precedente resta da parte per 30 giorni.
-- **Avvisi *Avvisami*** (§ 3.8): fino alla fine della partita.
+- **Avvisi *Avvisami*** (§ 3.8): per una partita, fino a circa due giorni dopo; per tutte le partite, finché li spegni o cancelliamo la registrazione dell'installazione (vedi *Notifiche push*).
 - **Sessioni**: fino alla scadenza o alla disconnessione.
 - **Codici di verifica**: 10 minuti, il tempo della loro validità.
 - **Dati diagnostici**: le segnalazioni di crash 90 giorni; gli eventi di utilizzo 2 mesi, dopo i quali restano solo report aggregati, che non identificano nessuno.

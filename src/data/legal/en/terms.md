@@ -2,7 +2,7 @@
 title: Terms of Service
 description: The terms of use of the Rosanero app.
 eyebrow: Legal · Terms
-updated: 2026-12-09
+updated: 2026-12-10
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Who we are, and what we are not" }
@@ -104,7 +104,7 @@ You can ask us at any time to remove your requests, even after deleting your acc
 
 On each Palermo match's page you can vote on the **prediction** and the **man of the match**, and play *Indovina l'undici* (guess the starting eleven). It is a **free** game, just for fun: **there is nothing to win**, nothing to pay, and it has nothing to do with betting. The results reflect the opinions of those who voted and have no official or statistical value.
 
-Voting needs an account. Each account has one vote per poll, which you can change while the poll is open. Do not use several accounts or automated means to skew the results: if you do, we may cancel the votes concerned and, in serious cases, suspend the account (§ 4). How we process vote data is explained in the [Privacy policy](/en/privacy/) (§ 3.8).
+Voting needs an account. Each account has one vote per poll. You can change the prediction and *Indovina l'undici* while they are open; the man of the match vote is final. Do not use several accounts or automated means to skew the results: if you do, we may cancel the votes concerned and, in serious cases, suspend the account (§ 4). How we process vote data is explained in the [Privacy policy](/en/privacy/) (§ 3.8).
 
 On iPhone, to play you choose a **nickname** and accept *Le regole della Curva* (the rules of the Curva), which the app shows you before you join and which form part of these terms. The nickname may not offend, discriminate or be vulgar, pass itself off as the club, a player, another person or the people who run the app, or contain advertising, links or personal data, yours or anyone else's. If you break the rules we may replace your nickname with a temporary one or suspend you from the game and, in serious cases, suspend the account (§ 4). If the rules change we show them to you again, and you need to accept them to keep playing. How we process the nickname and the avatar is explained in the [Privacy policy](/en/privacy/) (§ 3.10).
 

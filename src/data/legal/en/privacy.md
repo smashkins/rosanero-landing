@@ -2,7 +2,7 @@
 title: Privacy Policy
 description: What personal data the Rosanero app processes, why, and what rights you have.
 eyebrow: Legal · Privacy
-updated: 2026-12-09
+updated: 2026-12-10
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Data controller" }
@@ -96,7 +96,7 @@ Every time it opens, even if you have not turned notifications on yet, the app r
 
 For every notification sent we also record the delivery outcome (for example sent, expired or refused by Apple or Google). To prevent abuse the server uses the request's **IP address** in memory only, for as long as it takes to limit repeated requests.
 
-We use this data only for notifications, and we send them to you only if you have granted the permission and left that type on. Apple, on iPhone, and Google, on Android, receive the token and the content of the notification, not your name or your email. On Android every notification goes through Firebase Cloud Messaging; on iPhone only some announcements do (see below).
+We use this data only for notifications, and we send them to you only if you have granted the permission and left that type on. The exception is the result of the man of the match vote, which goes to those who voted (§ 3.8). Apple, on iPhone, and Google, on Android, receive the token and the content of the notification, not your name or your email. On Android every notification goes through Firebase Cloud Messaging; on iPhone only some announcements do (see below).
 
 If *App news* is on, when a new version is out we tell you with a notification and, if after 7 days the app still reports the older version, with a single reminder.
 
@@ -123,7 +123,9 @@ In the *Community* tab you find public YouTube videos picked from the channels w
 
 On each Palermo match's page you can vote on the **prediction** and the **man of the match**, and play *Indovina l'undici* (guess the starting eleven). Voting needs an account and, on iPhone, your fan profile (§ 3.10): for each vote we keep your **account identifier**, the **match**, the **kind of vote**, **your choice** (for *Indovina l'undici*, the line-up you picked) and the **date**. Others see only totals and percentages, never who voted for what. Votes are kept for as long as the account exists, for the season's figures: if you delete your account, your votes are deleted and taken out of the totals.
 
-With *Avvisami* you can ask, match by match, to be told when the line-ups are out or the vote opens. The reminder belongs to the **app installation** (§ 3.6), not to the account: we keep the match and the reminders you asked for, and delete them when the match is over.
+When the man of the match vote closes, we send those who voted a notification with the result and the player they had picked, if they allowed notifications. To stop getting it, turn Rosanero's notifications off in the phone's settings.
+
+With *Avvisami* you can ask to be told when the line-ups are out or the vote opens, for one match or, on iPhone, for every match, also from *Settings → Notifications*. If you ask for the vote's reminder and have not voted yet, we also send you one more before it closes; so as not to send it to those who have already voted, we use the link with the account (§ 3.6). The reminder belongs to the **app installation** (§ 3.6), not to the account. We delete the choice for one match about two days after it; the one for every match stays until you turn it off.
 
 ### 3.9 Team crests and player photos
 
@@ -200,7 +202,7 @@ Some of the providers listed above are based in the United States. Where this in
 - **Account data**: for as long as the account exists. If you delete it, the data attached to it is deleted with it (see § 9). It then remains only in the nightly database backups, kept on the same server: we delete those older than 7 days, so within 10 days no trace of it remains.
 - **Votes** (§ 3.8): for as long as the account exists; if you delete it, they are deleted with it.
 - **Fan profile** (§ 3.10): for as long as the account exists; if you delete it, the profile is deleted with it and your nickname is free again at once. After a change, your previous nickname is held for 30 days.
-- ***Avvisami* reminders** (§ 3.8): until the match is over.
+- ***Avvisami* reminders** (§ 3.8): for one match, until about two days after it; for every match, until you turn them off or we delete the installation's registration (see *Push notifications*).
 - **Sessions**: until they expire or you sign out.
 - **Verification codes**: 10 minutes, as long as they are valid.
 - **Diagnostic data**: crash reports 90 days; usage events 2 months, after which only aggregated reports remain, which do not identify anyone.

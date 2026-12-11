@@ -2,7 +2,7 @@
 title: Informativa sulla privacy
 description: Quali dati personali tratta l'app Rosanero, perché, e quali diritti hai.
 eyebrow: Legale · Privacy
-updated: 2026-12-10
+updated: 2026-12-11
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Titolare del trattamento" }
@@ -123,7 +123,7 @@ Nella pagina di ogni partita del Palermo puoi votare il **pronostico**, il **mig
 
 Quando si chiude il voto per il migliore in campo, a chi ha votato inviamo una notifica con il risultato e il giocatore che aveva scelto, se ha concesso il permesso per le notifiche. Per non riceverla, spegni le notifiche di Rosanero nelle impostazioni del telefono.
 
-Con *Avvisami* puoi chiedere di essere avvisato quando escono le formazioni o si apre il voto, per una partita o, su iPhone, per tutte, anche da *Impostazioni → Notifiche*. Se chiedi l'avviso per il voto e non hai ancora votato, ti inviamo anche un promemoria prima che si chiuda; per non mandarlo a chi ha già votato usiamo il collegamento con l'account (§ 3.6). L'avviso è legato all'**installazione dell'app** (§ 3.6), non all'account. La scelta per una partita la cancelliamo circa due giorni dopo; quella per tutte resta finché la spegni.
+Con *Avvisami* puoi chiedere di essere avvisato quando escono le formazioni o si apre il voto, per una partita o per tutte, anche da *Impostazioni → Notifiche*. Se chiedi l'avviso per il voto e non hai ancora votato, ti inviamo anche un promemoria prima che si chiuda; per non mandarlo a chi ha già votato usiamo il collegamento con l'account (§ 3.6). L'avviso è legato all'**installazione dell'app** (§ 3.6), non all'account. La scelta per una partita la cancelliamo circa due giorni dopo; quella per tutte resta finché la spegni.
 
 ### 3.9 Stemmi e foto dei giocatori
 

@@ -2,7 +2,7 @@
 title: Privacy Policy
 description: What personal data the Rosanero app processes, why, and what rights you have.
 eyebrow: Legal · Privacy
-updated: 2026-12-10
+updated: 2026-12-11
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Data controller" }
@@ -125,7 +125,7 @@ On each Palermo match's page you can vote on the **prediction** and the **man of
 
 When the man of the match vote closes, we send those who voted a notification with the result and the player they had picked, if they allowed notifications. To stop getting it, turn Rosanero's notifications off in the phone's settings.
 
-With *Avvisami* you can ask to be told when the line-ups are out or the vote opens, for one match or, on iPhone, for every match, also from *Settings → Notifications*. If you ask for the vote's reminder and have not voted yet, we also send you one more before it closes; so as not to send it to those who have already voted, we use the link with the account (§ 3.6). The reminder belongs to the **app installation** (§ 3.6), not to the account. We delete the choice for one match about two days after it; the one for every match stays until you turn it off.
+With *Avvisami* you can ask to be told when the line-ups are out or the vote opens, for one match or for every match, also from *Settings → Notifications*. If you ask for the vote's reminder and have not voted yet, we also send you one more before it closes; so as not to send it to those who have already voted, we use the link with the account (§ 3.6). The reminder belongs to the **app installation** (§ 3.6), not to the account. We delete the choice for one match about two days after it; the one for every match stays until you turn it off.
 
 ### 3.9 Team crests and player photos
 

@@ -2,7 +2,7 @@
 title: Privacy Policy
 description: What personal data the Rosanero app processes, why, and what rights you have.
 eyebrow: Legal · Privacy
-updated: 2026-12-11
+updated: 2026-12-13
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Data controller" }
@@ -121,7 +121,7 @@ In the *Community* tab you find public YouTube videos picked from the channels w
 
 ### 3.8 The fans' vote and match reminders
 
-On each Palermo match's page you can vote on the **prediction** and the **man of the match**, and play *Indovina l'undici* (guess the starting eleven). Voting needs an account and, on iPhone, your fan profile (§ 3.10): for each vote we keep your **account identifier**, the **match**, the **kind of vote**, **your choice** (for *Indovina l'undici*, the line-up you picked) and the **date**. Others see only totals and percentages, never who voted for what. Votes are kept for as long as the account exists, for the season's figures: if you delete your account, your votes are deleted and taken out of the totals.
+On each Palermo match's page you can vote on the **prediction** and the **man of the match**, and play *Indovina l'undici* (guess the starting eleven). Voting needs an account and your fan profile (§ 3.10): for each vote we keep your **account identifier**, the **match**, the **kind of vote**, **your choice** (for *Indovina l'undici*, the line-up you picked) and the **date**. Others see only totals and percentages, never who voted for what. Votes are kept for as long as the account exists, for the season's figures: if you delete your account, your votes are deleted and taken out of the totals.
 
 When the man of the match vote closes, we send those who voted a notification with the result and the player they had picked, if they allowed notifications. To stop getting it, turn Rosanero's notifications off in the phone's settings.
 
@@ -133,7 +133,7 @@ When the app shows team crests or player photos, it downloads them **straight fr
 
 ### 3.10 Your fan profile
 
-On iPhone, with an account you can join the **fans' game**: you choose a **nickname** and an **avatar**, accept *Le regole della Curva* (the rules of the Curva) and confirm that you are at least 14. The app offers it after you sign in, from your fan page and before a vote (§ 3.8). For each account we keep:
+With an account you can join the **fans' game**: you choose a **nickname** and an **avatar**, accept *Le regole della Curva* (the rules of the Curva) and confirm that you are at least 14. The app offers it after you sign in, from your fan page and before a vote (§ 3.8). For each account we keep:
 
 - the **nickname**, which you choose among letters, digits, `_` and `.`. An automatic check refuses those already taken, reserved ones (for example the names of clubs, leagues and the app) and offensive ones. You can change it once every 30 days: after a change we hold your previous nickname for 30 days, so that nobody else takes it;
 - the **avatar**: the style you pick among those we offer, the text it is drawn from (the nickname you had when you picked it, which stays even if you later change your nickname) and any options, such as the background colour. You upload no image: our server draws the picture, with the open-source DiceBear library, and no outside service is involved;

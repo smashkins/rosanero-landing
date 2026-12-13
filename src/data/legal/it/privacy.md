@@ -2,7 +2,7 @@
 title: Informativa sulla privacy
 description: Quali dati personali tratta l'app Rosanero, perché, e quali diritti hai.
 eyebrow: Legale · Privacy
-updated: 2026-12-11
+updated: 2026-12-13
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Titolare del trattamento" }
@@ -119,7 +119,7 @@ Nella scheda *Community* trovi video pubblici di YouTube scelti tra i canali che
 
 ### 3.8 Il voto dei tifosi e gli avvisi delle partite
 
-Nella pagina di ogni partita del Palermo puoi votare il **pronostico**, il **migliore in campo** e giocare a *Indovina l'undici*. Per votare serve un account e, su iPhone, il profilo da tifoso (§ 3.10): per ogni voto conserviamo l'**identificativo del tuo account**, la **partita**, il **tipo di voto**, la **tua scelta** (per *Indovina l'undici*, la formazione che hai scelto) e la **data**. Gli altri vedono solo i totali e le percentuali, mai chi ha votato cosa. I voti restano finché l'account esiste, per i numeri della stagione: se elimini l'account, i tuoi voti vengono cancellati e tolti dai totali.
+Nella pagina di ogni partita del Palermo puoi votare il **pronostico**, il **migliore in campo** e giocare a *Indovina l'undici*. Per votare servono un account e il profilo da tifoso (§ 3.10): per ogni voto conserviamo l'**identificativo del tuo account**, la **partita**, il **tipo di voto**, la **tua scelta** (per *Indovina l'undici*, la formazione che hai scelto) e la **data**. Gli altri vedono solo i totali e le percentuali, mai chi ha votato cosa. I voti restano finché l'account esiste, per i numeri della stagione: se elimini l'account, i tuoi voti vengono cancellati e tolti dai totali.
 
 Quando si chiude il voto per il migliore in campo, a chi ha votato inviamo una notifica con il risultato e il giocatore che aveva scelto, se ha concesso il permesso per le notifiche. Per non riceverla, spegni le notifiche di Rosanero nelle impostazioni del telefono.
 
@@ -131,7 +131,7 @@ Quando l'app mostra gli stemmi delle squadre o le foto dei giocatori, li scarica
 
 ### 3.10 Il profilo da tifoso
 
-Su iPhone, con un account puoi entrare nel **gioco dei tifosi**: scegli un **nickname** e un **avatar**, accetti *Le regole della Curva* e confermi di avere almeno 14 anni. L'app te lo propone dopo l'accesso, dalla tua pagina del tifoso e prima di un voto (§ 3.8). Per ogni account conserviamo:
+Con un account puoi entrare nel **gioco dei tifosi**: scegli un **nickname** e un **avatar**, accetti *Le regole della Curva* e confermi di avere almeno 14 anni. L'app te lo propone dopo l'accesso, dalla tua pagina del tifoso e prima di un voto (§ 3.8). Per ogni account conserviamo:
 
 - il **nickname**, che scegli tu tra lettere, numeri, `_` e `.`. Un controllo automatico rifiuta quelli già presi, quelli riservati (per esempio i nomi dei club, delle leghe e dell'app) e quelli offensivi. Puoi cambiarlo una volta ogni 30 giorni: dopo un cambio teniamo da parte per 30 giorni il nickname precedente, perché nessun altro lo prenda;
 - l'**avatar**: lo stile che scegli tra quelli che offriamo, il testo da cui è disegnato (il nickname che avevi quando l'hai scelto, che resta anche se poi cambi nickname) ed eventuali opzioni, come il colore di sfondo. Non carichi alcuna immagine: il disegno lo crea il nostro server, con la libreria open source DiceBear, senza servizi esterni;

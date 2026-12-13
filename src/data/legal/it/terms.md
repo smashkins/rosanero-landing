@@ -2,7 +2,7 @@
 title: Termini di servizio
 description: Le condizioni d'uso dell'app Rosanero.
 eyebrow: Legale · Termini
-updated: 2026-12-10
+updated: 2026-12-13
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Chi siamo, e cosa non siamo" }
@@ -104,7 +104,7 @@ Nella pagina di ogni partita del Palermo puoi votare il **pronostico** e il **mi
 
 Per votare serve un account. Ogni account ha un voto per ciascun sondaggio. Il pronostico e *Indovina l'undici* li puoi cambiare finché sono aperti; il voto per il migliore in campo è definitivo. Non usare più account né sistemi automatici per alterare i risultati: in quel caso possiamo annullare i voti interessati e, nei casi gravi, sospendere l'account (§ 4). Come trattiamo i dati dei voti lo spiega l'[Informativa sulla privacy](/privacy/) (§ 3.8).
 
-Su iPhone, per giocare scegli un **nickname** e accetti *Le regole della Curva*, che l'app ti mostra prima di entrare e che fanno parte di questi termini. Il nickname non può offendere, discriminare o essere volgare, né farsi passare per il club, per un giocatore, per un'altra persona o per chi gestisce l'app, né contenere pubblicità, link o dati personali, tuoi o di altri. Se non rispetti le regole possiamo sostituire il tuo nickname con uno provvisorio o sospenderti dal gioco e, nei casi gravi, sospendere l'account (§ 4). Se le regole cambiano te le mostriamo di nuovo, e per continuare a giocare vanno accettate. Come trattiamo il nickname e l'avatar lo spiega l'[Informativa sulla privacy](/privacy/) (§ 3.10).
+Per giocare scegli un **nickname** e accetti *Le regole della Curva*, che l'app ti mostra prima di entrare e che fanno parte di questi termini. Il nickname non può offendere, discriminare o essere volgare, né farsi passare per il club, per un giocatore, per un'altra persona o per chi gestisce l'app, né contenere pubblicità, link o dati personali, tuoi o di altri. Se non rispetti le regole possiamo sostituire il tuo nickname con uno provvisorio o sospenderti dal gioco e, nei casi gravi, sospendere l'account (§ 4). Se le regole cambiano te le mostriamo di nuovo, e per continuare a giocare vanno accettate. Come trattiamo il nickname e l'avatar lo spiega l'[Informativa sulla privacy](/privacy/) (§ 3.10).
 
 <h2 id="sez-10">10. Disponibilità del servizio</h2>
 

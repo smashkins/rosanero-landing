@@ -2,7 +2,7 @@
 title: Eliminazione account
 description: Come eliminare il tuo account Rosanero dall'app o via email, anche senza l'app, e cosa viene cancellato e cosa no.
 eyebrow: Eliminazione account
-updated: 2026-12-09
+updated: 2026-12-16
 placeholder: false
 toc:
   - { id: in-app, label: Dall'app }
@@ -39,7 +39,7 @@ Dall'app la cancellazione è immediata; via email avviene entro 30 giorni. Dai n
 - il **profilo**: nome, indirizzo email, stato di verifica dell'email e, se accedevi con Google, il link alla tua immagine del profilo;
 - le **identità collegate** (Apple, Google, email e password), i token rilasciati da Apple e Google e l'hash della password;
 - le **sessioni**, ciascuna con l'indirizzo IP e lo user agent registrati quando è stata aperta;
-- i tuoi **voti** (il pronostico, il migliore in campo e *Indovina l'undici*), che vengono anche tolti dai totali;
+- i tuoi **voti** (il pronostico, il migliore e il peggiore in campo e *Indovina l'undici*), che vengono anche tolti dai totali, e i tuoi **punti**;
 - il tuo **profilo da tifoso**, se l'avevi creato: il nickname, anche quello precedente se l'avevi cambiato da meno di 30 giorni, l'avatar, la versione delle regole della Curva che avevi accettato e la conferma di avere almeno 14 anni. Il nickname torna subito disponibile per gli altri.
 
 Inoltre:
@@ -56,6 +56,7 @@ Se accedevi con Google, Rosanero può restare nell'elenco delle app di terze par
 - **Suggerimenti e segnalazioni.** Le richieste che abbiamo approvato restano pubbliche sulla bacheca, non più collegate ad alcun account. Le rimuoviamo su richiesta entro 30 giorni, anche se non elimini l'account: scrivi a [support@rosanero.app](mailto:support@rosanero.app) indicandone i titoli.
 - **Dati di Firebase.** I dati di crash e di utilizzo raccolti da Firebase non sono collegati all'account. Le segnalazioni di crash sono conservate 90 giorni, gli eventi di utilizzo 2 mesi; dopo restano solo report aggregati, che non identificano nessuno.
 - **Notifiche push.** Le registrazioni dei tuoi dispositivi, iPhone e Android, restano, non più collegate ad alcun account, così continui a ricevere le notifiche che hai attivato. Per non riceverle più, spegnile nelle impostazioni del telefono o nell'app, in *Impostazioni → Notifiche*. Cancelliamo la registrazione dopo 90 giorni in cui l'app non si apre, per esempio se la disinstalli.
+- **L'identificativo dell'account.** Teniamo solo questo codice, senza nome né email, per non assegnare di nuovo dei punti a un account eliminato. Lo cancelliamo al primo conteggio dei punti dopo 30 giorni.
 - **Email al supporto.** Le email che ci scrivi, compresa la richiesta di cancellazione, sono conservate per 12 mesi dall'ultimo messaggio.
-- **Backup.** Ogni notte salviamo una copia del database sullo stesso server e cancelliamo quelle più vecchie di 7 giorni: entro 10 giorni dalla cancellazione, nei backup non resta nulla del tuo account. Non esistono altre copie.
+- **Backup.** Ogni notte salviamo una copia del database sullo stesso server e cancelliamo quelle più vecchie di 7 giorni: entro 10 giorni dalla cancellazione, nei backup non resta nulla del tuo account, tranne l'identificativo qui sopra finché lo teniamo. Non esistono altre copie.
 - **Beta.** L'iscrizione alla beta è separata dall'account. Per uscire dal test, scrivici a [support@rosanero.app](mailto:support@rosanero.app).

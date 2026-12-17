@@ -2,7 +2,7 @@
 title: Termini di servizio
 description: Le condizioni d'uso dell'app Rosanero.
 eyebrow: Legale · Termini
-updated: 2026-12-16
+updated: 2026-12-17
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Chi siamo, e cosa non siamo" }
@@ -100,7 +100,7 @@ Puoi chiederci in qualsiasi momento di rimuovere le tue richieste, anche dopo av
 
 <h2 id="sez-9">9. Il voto e il gioco dei tifosi</h2>
 
-Nella pagina di ogni partita del Palermo puoi votare il **pronostico**, il **migliore in campo** e, su iPhone, il **peggiore in campo**, e giocare a *Indovina l'undici*. È un gioco **gratuito** e solo per divertimento: **non si vince nulla**, non si paga nulla e non ha niente a che fare con le scommesse. I **punti** che prendi giocando non hanno alcun valore: non si comprano, non si scambiano e non danno diritto a premi. I risultati riportano le opinioni di chi ha votato e non hanno alcun valore ufficiale o statistico.
+Nella pagina di ogni partita del Palermo puoi votare il **pronostico**, il **migliore in campo** e il **peggiore in campo**, e giocare a *Indovina l'undici*. È un gioco **gratuito** e solo per divertimento: **non si vince nulla**, non si paga nulla e non ha niente a che fare con le scommesse. I **punti** che prendi giocando non hanno alcun valore: non si comprano, non si scambiano e non danno diritto a premi. I risultati riportano le opinioni di chi ha votato e non hanno alcun valore ufficiale o statistico.
 
 Per votare serve un account. Ogni account ha un voto per ciascun sondaggio. Il pronostico e *Indovina l'undici* li puoi cambiare finché sono aperti; i voti per il migliore e per il peggiore in campo sono definitivi. Non usare più account né sistemi automatici per alterare i risultati: in quel caso possiamo annullare i voti interessati, con i punti che hanno dato, e, nei casi gravi, sospendere l'account (§ 4). Come trattiamo i dati dei voti e dei punti lo spiega l'[Informativa sulla privacy](/privacy/) (§ 3.8, § 3.10).
 

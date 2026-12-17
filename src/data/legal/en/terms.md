@@ -2,7 +2,7 @@
 title: Terms of Service
 description: The terms of use of the Rosanero app.
 eyebrow: Legal · Terms
-updated: 2026-12-16
+updated: 2026-12-17
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Who we are, and what we are not" }
@@ -102,7 +102,7 @@ You can ask us at any time to remove your requests, even after deleting your acc
 
 <h2 id="sez-9">9. The fans' vote and game</h2>
 
-On each Palermo match's page you can vote on the **prediction**, the **man of the match** and, on iPhone, the **worst player**, and play *Indovina l'undici* (guess the starting eleven). It is a **free** game, just for fun: **there is nothing to win**, nothing to pay, and it has nothing to do with betting. The **points** you get by playing have no value: they cannot be bought or exchanged, and they entitle you to no prize. The results reflect the opinions of those who voted and have no official or statistical value.
+On each Palermo match's page you can vote on the **prediction**, the **man of the match** and the **worst player**, and play *Indovina l'undici* (guess the starting eleven). It is a **free** game, just for fun: **there is nothing to win**, nothing to pay, and it has nothing to do with betting. The **points** you get by playing have no value: they cannot be bought or exchanged, and they entitle you to no prize. The results reflect the opinions of those who voted and have no official or statistical value.
 
 Voting needs an account. Each account has one vote per poll. You can change the prediction and *Indovina l'undici* while they are open; the votes for the man of the match and for the worst player are final. Do not use several accounts or automated means to skew the results: if you do, we may cancel the votes concerned, with the points they earned, and, in serious cases, suspend the account (§ 4). How we process the data of votes and points is explained in the [Privacy policy](/en/privacy/) (§ 3.8, § 3.10).
 

@@ -2,7 +2,7 @@
 title: Informativa sulla privacy
 description: Quali dati personali tratta l'app Rosanero, perché, e quali diritti hai.
 eyebrow: Legale · Privacy
-updated: 2026-12-16
+updated: 2026-12-17
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Titolare del trattamento" }
@@ -58,7 +58,7 @@ Le versioni distribuite dell'app includono **Firebase Crashlytics** e **Firebase
 
 **Crashlytics** raccoglie le segnalazioni di crash (lo stack trace e lo stato dell'app al momento dell'errore), il modello del dispositivo, la versione del sistema, la versione dell'app e un identificativo dell'installazione.
 
-**Analytics** raccoglie gli eventi di utilizzo automatici, per esempio le sessioni, la prima apertura e il tempo di utilizzo. L'app registra anche eventi propri, che descrivono come la usi: per esempio le schermate che apri e i comandi principali che tocchi. Questi eventi indicano solo la schermata, il comando o l'opzione scelta, mai dati personali, e l'app non collega Analytics al tuo account. Analytics registra anche se hai attivato *Novità dall'app* (§ 3.6), per inviare alcuni annunci a gruppi di utenti scelti in base a come usano l'app. Su iPhone registra anche se i promemoria dei giochi (§ 3.8) sono attivi, o spenti perché non hai un account, e quale momento hai scelto, per capire come vengono usati. Analytics usa un identificativo dell'istanza dell'app generato dalla libreria; Google ricava dall'indirizzo IP una posizione approssimativa, a livello di paese o città.
+**Analytics** raccoglie gli eventi di utilizzo automatici, per esempio le sessioni, la prima apertura e il tempo di utilizzo. L'app registra anche eventi propri, che descrivono come la usi: per esempio le schermate che apri e i comandi principali che tocchi. Questi eventi indicano solo la schermata, il comando o l'opzione scelta, mai dati personali, e l'app non collega Analytics al tuo account. Analytics registra anche se hai attivato *Novità dall'app* (§ 3.6), per inviare alcuni annunci a gruppi di utenti scelti in base a come usano l'app. Registra anche se i promemoria dei giochi (§ 3.8) sono attivi, o spenti perché non hai un account, e quale momento hai scelto, per capire come vengono usati. Analytics usa un identificativo dell'istanza dell'app generato dalla libreria; Google ricava dall'indirizzo IP una posizione approssimativa, a livello di paese o città.
 
 Analytics è attivo dall'installazione. Puoi spegnerlo quando vuoi, su iPhone e su Android, in *Impostazioni → Privacy → Condividi statistiche d'uso*: da spento l'app non invia più nulla ad Analytics e l'identificativo salvato sul dispositivo viene azzerato, quindi se lo riaccendi riparte con uno nuovo, non collegato al precedente. Crashlytics non ha un interruttore: anche alle segnalazioni di crash puoi opporti scrivendoci.
 
@@ -88,7 +88,7 @@ A ogni apertura, anche se non hai ancora attivato le notifiche, l'app registra l
 - la **lingua** delle notifiche, tra quelle dell'app, ricavata da quella del dispositivo;
 - la **versione dell'app** e lo **store da cui è stata installata** (App Store, TestFlight, Google Play o altro), per avvisarti quando ne esce una più recente;
 - lo **stato del permesso** per le notifiche (per esempio concesso, negato o non ancora chiesto);
-- le tue **preferenze**: quali tipi di notifiche vuoi ricevere e, su iPhone, per quali giochi e in quale momento vuoi i promemoria (§ 3.8);
+- le tue **preferenze**: quali tipi di notifiche vuoi ricevere, e per quali giochi e in quale momento vuoi i promemoria (§ 3.8);
 - la **data e l'ora** dell'ultima registrazione, dell'ultimo cambio del permesso e dell'ultimo cambio delle scelte sui promemoria dei giochi;
 - se hai effettuato l'accesso, il **collegamento al tuo account**. Quando esci dall'account o lo elimini, il collegamento viene rimosso e l'installazione resta anonima.
 
@@ -119,13 +119,13 @@ Nella scheda *Community* trovi video pubblici di YouTube scelti tra i canali che
 
 ### 3.8 Il voto dei tifosi e gli avvisi delle partite
 
-Nella pagina di ogni partita del Palermo puoi votare il **pronostico**, il **migliore in campo** e, su iPhone, il **peggiore in campo**, e giocare a *Indovina l'undici*. Per votare servono un account e il profilo da tifoso (§ 3.10): per ogni voto conserviamo l'**identificativo del tuo account**, la **partita**, il **tipo di voto**, la **tua scelta** (per *Indovina l'undici*, la formazione che hai scelto) e la **data**. Gli altri vedono solo i totali e le percentuali, mai chi ha votato cosa. I voti restano finché l'account esiste, per i numeri della stagione: se elimini l'account, i tuoi voti vengono cancellati e tolti dai totali.
+Nella pagina di ogni partita del Palermo puoi votare il **pronostico**, il **migliore in campo** e il **peggiore in campo**, e giocare a *Indovina l'undici*. Per votare servono un account e il profilo da tifoso (§ 3.10): per ogni voto conserviamo l'**identificativo del tuo account**, la **partita**, il **tipo di voto**, la **tua scelta** (per *Indovina l'undici*, la formazione che hai scelto) e la **data**. Gli altri vedono solo i totali e le percentuali, mai chi ha votato cosa. I voti restano finché l'account esiste, per i numeri della stagione: se elimini l'account, i tuoi voti vengono cancellati e tolti dai totali.
 
 Quando si chiude il voto per il migliore in campo, a chi ha votato inviamo una notifica con il risultato e il giocatore che aveva scelto, se ha concesso il permesso per le notifiche. Per non riceverla, spegni le notifiche di Rosanero nelle impostazioni del telefono.
 
 Con *Avvisami* puoi chiedere di essere avvisato quando escono le formazioni o si apre il voto, per una partita o per tutte, anche da *Impostazioni → Notifiche*. Se chiedi l'avviso per il voto e non hai ancora votato, ti inviamo anche un promemoria prima che si chiuda; per non mandarlo a chi ha già votato usiamo il collegamento con l'account (§ 3.6). L'avviso è legato all'**installazione dell'app** (§ 3.6), non all'account. La scelta per una partita la cancelliamo circa due giorni dopo; quella per tutte resta finché la spegni.
 
-Su iPhone ci sono anche i **promemoria dei giochi** che non hai ancora fatto. Li regoli in *Impostazioni → Notifiche* o dalla tua pagina del tifoso: scegli per quali giochi li vuoi e, per quelli che chiudono prima della partita, in quale momento. Se accedi con un account sono già attivi, ma se usavi già l'app lo sono solo se avevi acceso gli avvisi del voto; puoi spegnerli quando vuoi. Anche queste scelte sono legate all'installazione dell'app, e usiamo il collegamento con l'account per non ricordarti un gioco che hai già fatto. Per ogni partita registriamo quali promemoria ti abbiamo inviato, quali no perché avevi già giocato, e se hai giocato dopo averli ricevuti: ci serve per non mandartene troppi e per capire se sono utili. Lo cancelliamo circa due giorni dopo la partita; restano solo conteggi complessivi, che non identificano nessuno.
+Ci sono anche i **promemoria dei giochi** che non hai ancora fatto. Li regoli in *Impostazioni → Notifiche* o dalla tua pagina del tifoso: scegli per quali giochi li vuoi e, per quelli che chiudono prima della partita, in quale momento. Se accedi con un account sono già attivi, ma se usavi già l'app lo sono solo se avevi acceso gli avvisi del voto; puoi spegnerli quando vuoi. Anche queste scelte sono legate all'installazione dell'app, e usiamo il collegamento con l'account per non ricordarti un gioco che hai già fatto. Per ogni partita registriamo quali promemoria ti abbiamo inviato, quali no perché avevi già giocato, e se hai giocato dopo averli ricevuti: ci serve per non mandartene troppi e per capire se sono utili. Lo cancelliamo circa due giorni dopo la partita; restano solo conteggi complessivi, che non identificano nessuno.
 
 ### 3.9 Stemmi e foto dei giocatori
 
@@ -145,9 +145,9 @@ Con un account puoi entrare nel **gioco dei tifosi**: scegli un **nickname** e u
 
 **Le tue partite.** La pagina del tifoso mostra anche i giochi delle partite in corso e quelli a cui hai partecipato nella stagione, con le tue scelte e il loro esito. Li ricaviamo dai voti che già conserviamo (§ 3.8), senza raccogliere altri dati.
 
-**I tuoi punti.** Ogni gioco dà punti. Per ogni partita a cui giochi conserviamo, con l'identificativo del tuo account, i punti che hai preso in ciascun gioco, il massimo che potevi prendere, come li hai presi (per esempio quanti titolari hai indovinato) e la data. Li calcola il nostro server dai tuoi voti e da com'è andata la partita. Li contiamo anche se giochi da Android, dove l'app ancora non li mostra.
+**I tuoi punti.** Ogni gioco dà punti. Per ogni partita a cui giochi conserviamo, con l'identificativo del tuo account, i punti che hai preso in ciascun gioco, il massimo che potevi prendere, come li hai presi (per esempio quanti titolari hai indovinato) e la data. Li calcola il nostro server dai tuoi voti e da com'è andata la partita.
 
-**La tessera da condividere.** Su iPhone puoi condividere la tua tessera come immagine, con il nickname, l'avatar e i punti. L'app la crea sul telefono e la invia dove scegli tu: noi non la riceviamo, e dopo che l'hai condivisa non possiamo ritirarla.
+**La tessera da condividere.** Puoi condividere la tua tessera come immagine, con il nickname, l'avatar e i punti. L'app la crea sul telefono e la invia dove scegli tu: noi non la riceviamo, e dopo che l'hai condivisa non possiamo ritirarla.
 
 Il profilo resta finché l'account esiste e viene cancellato con l'account (§ 9). Con Analytics (§ 3.3), se non l'hai spento, l'app registra solo che sei entrato nel gioco o hai rimandato, da quale schermata e con quale stile di avatar, quando cambi nickname o avatar e quando condividi la tessera: mai il nickname né i punti.
 

@@ -2,7 +2,7 @@
 title: Informativa sulla privacy
 description: Quali dati personali tratta l'app Rosanero, perché, e quali diritti hai.
 eyebrow: Legale · Privacy
-updated: 2026-12-17
+updated: 2026-12-23
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Titolare del trattamento" }
@@ -29,7 +29,7 @@ Non è stato nominato un responsabile della protezione dei dati (DPO), non ricor
 
 <h2 id="sez-2">2. Puoi usare Rosanero senza account</h2>
 
-Partite, risultati, classifiche, i risultati del voto dei tifosi e i video della Community sono consultabili **senza registrarsi**, e anche la bacheca dei suggerimenti funziona senza account. Se non crei un account non trattiamo alcun dato identificativo: restano solo i dati tecnici e diagnostici descritti al § 3.3, la registrazione per le notifiche push (§ 3.6), le informazioni tecniche necessarie a consegnarti i contenuti, se usi la bacheca ciò che ci invii lì (§ 3.4), se guardi i video della Community i dati che raccoglie YouTube (§ 3.7) e, quando l'app mostra stemmi e foto, i dati tecnici che riceve il server di immagini del nostro fornitore (§ 3.9).
+Partite, risultati, classifiche, i risultati del voto dei tifosi, la classifica dei tifosi e i video della Community sono consultabili **senza registrarsi**, e anche la bacheca dei suggerimenti funziona senza account. Se non crei un account non trattiamo alcun dato identificativo: restano solo i dati tecnici e diagnostici descritti al § 3.3, la registrazione per le notifiche push (§ 3.6), le informazioni tecniche necessarie a consegnarti i contenuti, se usi la bacheca ciò che ci invii lì (§ 3.4), se guardi i video della Community i dati che raccoglie YouTube (§ 3.7) e, quando l'app mostra stemmi e foto, i dati tecnici che riceve il server di immagini del nostro fornitore (§ 3.9).
 
 <h2 id="sez-3">3. Quali dati trattiamo</h2>
 
@@ -127,6 +127,8 @@ Con *Avvisami* puoi chiedere di essere avvisato quando escono le formazioni o si
 
 Ci sono anche i **promemoria dei giochi** che non hai ancora fatto. Li regoli in *Impostazioni → Notifiche* o dalla tua pagina del tifoso: scegli per quali giochi li vuoi e, per quelli che chiudono prima della partita, in quale momento. Se accedi con un account sono già attivi, ma se usavi già l'app lo sono solo se avevi acceso gli avvisi del voto; puoi spegnerli quando vuoi. Anche queste scelte sono legate all'installazione dell'app, e usiamo il collegamento con l'account per non ricordarti un gioco che hai già fatto. Per ogni partita registriamo quali promemoria ti abbiamo inviato, quali no perché avevi già giocato, e se hai giocato dopo averli ricevuti: ci serve per non mandartene troppi e per capire se sono utili. Lo cancelliamo circa due giorni dopo la partita; restano solo conteggi complessivi, che non identificano nessuno.
 
+Su iPhone, tra i promemoria dei giochi c'è anche quello del *Check-in* (§ 3.11), quando apre. Sempre su iPhone, alla fine di ogni turno di cinque partite può arrivarti una notifica con il giocatore più votato dai tifosi e, se sei primo nella classifica del turno, con il tuo risultato (§ 3.10). È attiva dall'inizio, anche senza account, se hai concesso il permesso per le notifiche: la spegni con *Fine del turno*, in *Impostazioni → Notifiche*.
+
 ### 3.9 Stemmi e foto dei giocatori
 
 Quando l'app mostra gli stemmi delle squadre o le foto dei giocatori, li scarica **direttamente dal server di immagini del nostro fornitore di dati sportivi**, API-Sports (`media.api-sports.io`). Come per qualsiasi immagine scaricata da internet, quel server riceve l'**indirizzo IP** e le informazioni tecniche della richiesta, per esempio il tipo di dispositivo e di sistema. Non gli inviamo altri dati che ti riguardino, e non serve un account. L'app conserva le immagini già scaricate sul dispositivo, per non scaricarle ogni volta.
@@ -141,7 +143,15 @@ Con un account puoi entrare nel **gioco dei tifosi**: scegli un **nickname** e u
 - la **conferma di avere almeno 14 anni** e il momento in cui l'hai data (§ 11);
 - la data di creazione del profilo e quella dell'ultimo cambio di nickname.
 
-**Chi lo vede.** Oggi il nickname, l'avatar e i punti li vedi solo tu, nella tua pagina del tifoso: nessuna parte dell'app li mostra agli altri utenti. Chi sceglie un nickname può solo sapere che è già preso, non da chi. Le regole della Curva lo descrivono come pubblico: prima che gli altri possano vederlo aggiorneremo questa informativa.
+**Chi lo vede.** Il nickname e l'avatar sono **pubblici**: scegli un nickname che non dica chi sei, se non vuoi farti riconoscere. Li vede chiunque usi l'app, anche senza account, in questi punti:
+
+- nella **classifica dei tifosi**, della stagione e del turno (cinque partite), con il tuo posto, i tuoi punti, le partite a cui hai giocato e i punti presi nelle ultime. Ci entra chi ha un nickname e almeno una partita conteggiata; chi arriva primo in un turno è indicato come Campione del turno;
+- nella tua **tessera**, che si apre dalla classifica: aggiunge da quando sei nel gioco, quanti pronostici hai indovinato, quanti titolari indovini in media e a quali delle ultime partite hai fatto il check-in, da casa o allo stadio;
+- sui **posti dello stadio**, se fai il check-in (§ 3.11).
+
+Gli altri non vedono mai il tuo nome, la tua email né come hai votato. Per ora queste pagine sono solo nell'app per iPhone, dalla versione 0.7.0, ma nella classifica c'è anche chi gioca da Android.
+
+**Segnalare e bloccare.** Con un account puoi segnalare il nickname di un tifoso o bloccarlo. Di una **segnalazione** conserviamo chi l'ha inviata, il nickname segnalato, il motivo, il dettaglio che scrivi se vuoi, la data e la nostra decisione. La legge solo chi gestisce l'app, e il tifoso segnalato non viene a sapere chi l'ha segnalato. Se un nickname viola le regole della Curva possiamo sostituirlo con uno provvisorio o togliere il tifoso dalla classifica. Di un **blocco** conserviamo chi ha bloccato chi e quando: finché dura, nessuno dei due vede il nickname e l'avatar dell'altro. Puoi toglierlo quando vuoi, in *Tifosi bloccati*.
 
 **Le tue partite.** La pagina del tifoso mostra anche i giochi delle partite in corso e quelli a cui hai partecipato nella stagione, con le tue scelte e il loro esito. Li ricaviamo dai voti che già conserviamo (§ 3.8), senza raccogliere altri dati.
 
@@ -149,7 +159,27 @@ Con un account puoi entrare nel **gioco dei tifosi**: scegli un **nickname** e u
 
 **La tessera da condividere.** Puoi condividere la tua tessera come immagine, con il nickname, l'avatar e i punti. L'app la crea sul telefono e la invia dove scegli tu: noi non la riceviamo, e dopo che l'hai condivisa non possiamo ritirarla.
 
-Il profilo resta finché l'account esiste e viene cancellato con l'account (§ 9). Con Analytics (§ 3.3), se non l'hai spento, l'app registra solo che sei entrato nel gioco o hai rimandato, da quale schermata e con quale stile di avatar, quando cambi nickname o avatar e quando condividi la tessera: mai il nickname né i punti.
+Il profilo resta finché l'account esiste e viene cancellato con l'account (§ 9). Con Analytics (§ 3.3), se non l'hai spento, l'app registra solo che sei entrato nel gioco o hai rimandato, da quale schermata e con quale stile di avatar, quando cambi nickname o avatar, quando condividi la tessera e quando segnali o blocchi un tifoso, con il motivo che hai scelto per la segnalazione: mai il nickname, tuo o di altri, né i punti.
+
+### 3.11 Il Check-in (su iPhone)
+
+Su iPhone, per le partite ufficiali del Palermo, puoi fare il **Check-in**: scegli un posto in uno stadio disegnato in 3D e dici se segui la partita da casa o allo stadio. È un gioco, e il posto è simbolico: non dice dove sei seduto davvero. Servono un account e il profilo da tifoso (§ 3.10).
+
+**Cosa conserviamo.** Con l'identificativo del tuo account: la **partita**, il **posto** scelto, se l'hai fatto **da casa o allo stadio**, quando vuoi che si veda il tuo nickname, la **data e l'ora** e i **punti** che ti dà.
+
+**La tua posizione resta sul telefono.** Solo se scegli *Allo stadio*, quando fai il check-in e a ogni cambio di posto, l'app chiede all'iPhone la **posizione precisa** per controllare che tu sia nella zona dello stadio. Il controllo lo fa l'app sul telefono: la posizione non viene salvata e non viene inviata, né a noi né ad altri. A noi arriva solo il risultato, cioè che eri nella zona dello stadio per quella partita. Se rifiuti il permesso puoi fare il check-in da casa, che non usa la posizione.
+
+**Chi lo vede.** Lo stadio di ogni partita è **pubblico**: chiunque usi l'app, anche senza account, vede i posti occupati, il nickname e l'avatar di chi li occupa e se è da casa o allo stadio, **anche nelle partite passate**. Quindi, se fai il check-in allo stadio, gli altri possono sapere che eri lì. Puoi però scegliere di mostrare il nickname solo *Dopo la partita*: fino al fischio finale sul tuo posto si legge «Tifoso allo stadio», poi compare il nickname. La scelta si fa una volta sola per partita.
+
+**Senza rete.** Se allo stadio manca la connessione, l'app tiene sul telefono il posto, la tua scelta e l'ora del check-in, e li invia da sola quando torna la rete, al massimo entro mezzogiorno del giorno dopo la partita.
+
+**Il biglietto da condividere.** Dopo il check-in puoi condividere il tuo biglietto come immagine o come breve video. Non contiene il nickname, ma se eri allo stadio può dirlo. L'app lo crea sul telefono e lo invia dove scegli tu; se lo salvi in Foto, l'app chiede solo il permesso di aggiungerlo, senza leggere le tue foto. Noi non lo riceviamo, e dopo che l'hai condiviso non possiamo ritirarlo.
+
+Il check-in resta finché l'account esiste, perché tu abbia lo storico delle tue partite, e viene cancellato con l'account (§ 9). Se vuoi toglierne uno solo, scrivici a [support@rosanero.app](mailto:support@rosanero.app). Con Analytics (§ 3.3), se non l'hai spento, l'app registra che hai aperto lo stadio, fatto il check-in, cambiato posto o condiviso il biglietto, e se qualcosa l'ha impedito: mai se eri da casa o allo stadio, né il posto.
+
+### 3.12 I dati che restano sul telefono
+
+Per funzionare anche senza rete, su iPhone l'app conserva sul telefono gli ultimi dati che ha letto: partite, risultati, classifiche, formazioni e le pagine della Community. Se hai un account, anche il tuo profilo da tifoso, i giochi a cui partecipi e le comunicazioni: questi li cancella quando esci dall'account. Non finiscono nei backup del telefono e non vengono inviati a nessuno; spariscono se elimini l'app.
 
 <h2 id="sez-4">4. Perché trattiamo questi dati e su quale base giuridica</h2>
 
@@ -166,7 +196,9 @@ Il profilo resta finché l'account esiste e viene cancellato con l'account (§ 9
 | Invitarti alla beta e scriverti durante il test | § 3.5 | Consenso — lett. a) |
 | Inviarti le notifiche push che hai attivato e i promemoria dei giochi | § 3.6, § 3.8 | Legittimo interesse — lett. f) |
 | Raccogliere e mostrare il voto dei tifosi; inviarti gli avvisi *Avvisami* | § 3.8 | Esecuzione del contratto — lett. b) |
-| Creare e gestire il tuo profilo da tifoso; contare i tuoi punti e mostrarti i giochi a cui partecipi | § 3.10 | Esecuzione del contratto — lett. b) |
+| Creare e gestire il tuo profilo da tifoso; contare i tuoi punti, mostrarti i giochi a cui partecipi e pubblicare la classifica dei tifosi | § 3.10 | Esecuzione del contratto — lett. b) |
+| Gestire il Check-in e mostrare lo stadio di ogni partita | § 3.11 | Esecuzione del contratto — lett. b) |
+| Ricevere le segnalazioni sui nickname, decidere e far rispettare i blocchi tra tifosi | § 3.10 | Legittimo interesse — lett. f) |
 | Scegliere, in base all'uso dell'app, a chi inviare alcuni annunci | § 3.3, § 3.6 | Legittimo interesse — lett. f) |
 
 </div>
@@ -193,7 +225,7 @@ Non vendiamo i tuoi dati e non li cediamo per finalità di marketing di terzi. L
 - **API-Sports**, il nostro fornitore di dati sportivi, dal cui server l'app scarica stemmi e foto dei giocatori, che riceve l'indirizzo IP e le informazioni tecniche della richiesta (§ 3.9);
 - il **fornitore di hosting** dell'infrastruttura su cui gira il servizio.
 
-Gli altri utenti dell'app vedono le richieste che approviamo sulla bacheca (§ 3.4).
+Gli altri utenti dell'app vedono le richieste che approviamo sulla bacheca (§ 3.4), il tuo nickname, il tuo avatar e i tuoi punti nella classifica dei tifosi (§ 3.10) e i posti dei tuoi check-in (§ 3.11).
 
 Possiamo inoltre comunicare dati all'autorità giudiziaria o ad altre autorità competenti quando un obbligo di legge lo imponga.
 
@@ -205,7 +237,9 @@ Alcuni dei fornitori sopra elencati hanno sede negli Stati Uniti. Quando ciò co
 
 - **Dati dell'account**: finché l'account esiste. Se lo elimini, i dati collegati vengono cancellati insieme a esso (vedi § 9). Restano solo nei backup notturni del database, conservati sullo stesso server: cancelliamo quelli più vecchi di 7 giorni, quindi entro 10 giorni non ne resta traccia. Fa eccezione l'identificativo dell'account, che teniamo un po' più a lungo (vedi *Voti e punti*).
 - **Voti e punti** (§ 3.8, § 3.10): finché l'account esiste; se lo elimini, vengono cancellati con l'account. Teniamo solo l'identificativo dell'account eliminato, un codice senza nome né email, per non assegnargli di nuovo dei punti: lo cancelliamo al primo conteggio dei punti dopo 30 giorni.
-- **Profilo da tifoso** (§ 3.10): finché l'account esiste; se lo elimini, viene cancellato con l'account e il tuo nickname torna subito disponibile. Dopo un cambio, il nickname precedente resta da parte per 30 giorni.
+- **Profilo da tifoso** (§ 3.10): finché l'account esiste; se lo elimini, viene cancellato con l'account e il tuo nickname torna subito disponibile. Dopo un cambio, il nickname precedente resta da parte per 30 giorni. Un nickname tolto perché violava le regole resta invece riservato, senza più alcun collegamento con l'account, perché nessuno lo riprenda.
+- **Segnalazioni e blocchi** (§ 3.10): finché esistono sia l'account di chi li ha fatti sia quello di chi li ha ricevuti; se uno dei due viene eliminato, si cancellano subito. Un blocco finisce anche quando lo togli.
+- **Check-in** (§ 3.11): finché l'account esiste; se lo elimini, vengono cancellati con l'account e i posti tornano liberi. La posizione non la conserviamo mai.
 - **Avvisi *Avvisami*** (§ 3.8): per una partita, fino a circa due giorni dopo; per tutte le partite, finché li spegni o cancelliamo la registrazione dell'installazione (vedi *Notifiche push*).
 - **Promemoria dei giochi** (§ 3.8): le tue scelte, finché cancelliamo la registrazione dell'installazione; quali promemoria ti abbiamo inviato per una partita, fino a circa due giorni dopo.
 - **Sessioni**: fino alla scadenza o alla disconnessione.
@@ -219,9 +253,9 @@ Alcuni dei fornitori sopra elencati hanno sede negli Stati Uniti. Quando ciò co
 
 <h2 id="sez-9">9. Cancellare l'account</h2>
 
-Puoi eliminare il tuo account **direttamente dall'app**, in *Impostazioni → Elimina account*. La cancellazione è immediata: rimuove il profilo, le identità collegate, le sessioni, i tuoi voti, i tuoi punti e il tuo profilo da tifoso (§ 3.10), scollega dall'account le registrazioni per le notifiche push dei tuoi dispositivi, revoca l'autorizzazione concessa ad Apple se avevi effettuato l'accesso con Apple, e l'app ti disconnette, rimuovendo il token di sessione dal dispositivo. È un'operazione **irreversibile**.
+Puoi eliminare il tuo account **direttamente dall'app**, in *Impostazioni → Elimina account*. La cancellazione è immediata: rimuove il profilo, le identità collegate, le sessioni, i tuoi voti, i tuoi punti, il tuo profilo da tifoso con le segnalazioni e i blocchi (§ 3.10) e i tuoi check-in (§ 3.11), scollega dall'account le registrazioni per le notifiche push dei tuoi dispositivi, revoca l'autorizzazione concessa ad Apple se avevi effettuato l'accesso con Apple, e l'app ti disconnette, rimuovendo il token di sessione dal dispositivo. È un'operazione **irreversibile**.
 
-Non vengono cancellati: le richieste approvate sulla bacheca, che rimuoviamo se ce lo chiedi, anche senza eliminare l'account; i dati di Firebase, che non sono collegati all'account; le registrazioni per le notifiche push, che restano anonime, così continui a ricevere le notifiche che hai attivato (§ 3.6); le email scambiate con il supporto; l'identificativo dell'account eliminato, per circa 30 giorni; i backup del database, dove i dati restano al massimo 10 giorni. I tempi sono al § 8. Le istruzioni passo per passo, anche per chi non ha più l'app, sono nella pagina [Eliminazione account](/delete-account/).
+Non vengono cancellati: le richieste approvate sulla bacheca, che rimuoviamo se ce lo chiedi, anche senza eliminare l'account; i dati di Firebase, che non sono collegati all'account; le registrazioni per le notifiche push, che restano anonime, così continui a ricevere le notifiche che hai attivato (§ 3.6); le email scambiate con il supporto; l'identificativo dell'account eliminato, per circa 30 giorni; un nickname che avevamo tolto perché violava le regole, senza collegamento con l'account; i backup del database, dove i dati restano al massimo 10 giorni. I tempi sono al § 8. Le istruzioni passo per passo, anche per chi non ha più l'app, sono nella pagina [Eliminazione account](/delete-account/).
 
 <h2 id="sez-10">10. I tuoi diritti</h2>
 

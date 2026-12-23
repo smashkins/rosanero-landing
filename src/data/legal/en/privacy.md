@@ -2,7 +2,7 @@
 title: Privacy Policy
 description: What personal data the Rosanero app processes, why, and what rights you have.
 eyebrow: Legal · Privacy
-updated: 2026-12-17
+updated: 2026-12-23
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Data controller" }
@@ -31,7 +31,7 @@ No Data Protection Officer has been appointed, as the conditions requiring one d
 
 <h2 id="sez-2">2. You can use Rosanero without an account</h2>
 
-Matches, results, standings, the fans' vote results and the Community's videos are browsable **without signing up**, and the suggestions board works without an account too. If you do not create an account we process no identifying data: only the technical and diagnostic data described in § 3.3, the push notification registration (§ 3.6), the technical information needed to deliver content to you, what you send us on the board if you use it (§ 3.4), if you watch the Community's videos the data YouTube collects (§ 3.7) and, when the app shows crests and photos, the technical data our provider's image server receives (§ 3.9).
+Matches, results, standings, the fans' vote results, the fans' table and the Community's videos are browsable **without signing up**, and the suggestions board works without an account too. If you do not create an account we process no identifying data: only the technical and diagnostic data described in § 3.3, the push notification registration (§ 3.6), the technical information needed to deliver content to you, what you send us on the board if you use it (§ 3.4), if you watch the Community's videos the data YouTube collects (§ 3.7) and, when the app shows crests and photos, the technical data our provider's image server receives (§ 3.9).
 
 <h2 id="sez-3">3. What we process</h2>
 
@@ -129,6 +129,8 @@ With *Avvisami* you can ask to be told when the line-ups are out or the vote ope
 
 There are also **reminders of the games** you have not played yet. You set them in *Settings → Notifications* or from your fan page: you choose for which games you want them and, for the games that close before the match, at which moment. If you sign in with an account they are already on, but if you were already using the app they are on only if you had turned the vote's reminders on; you can turn them off at any time. These choices, too, belong to the app installation, and we use the link with the account so as not to remind you of a game you have already played. For each match we record which reminders we sent you, which we did not because you had already played, and whether you played after getting them: we need it so as not to send you too many, and to understand whether they are useful. We delete it about two days after the match; only overall counts remain, which do not identify anyone.
 
+On iPhone, the games' reminders include one for the *Check-in* (§ 3.11), when it opens. Also on iPhone, at the end of each round of five matches you may get a notification with the player the fans voted for most and, if you are first in the round's table, with your result (§ 3.10). It is on from the start, without an account too, if you allowed notifications: turn it off with *End of round*, in *Settings → Notifications*.
+
 ### 3.9 Team crests and player photos
 
 When the app shows team crests or player photos, it downloads them **straight from our sports data provider's image server**, API-Sports (`media.api-sports.io`). As with any image downloaded from the internet, that server receives your **IP address** and the technical information of the request, such as the kind of device and system. We send it no other data about you, and no account is needed. The app keeps the images it has already downloaded on the device, so as not to download them every time.
@@ -143,7 +145,15 @@ With an account you can join the **fans' game**: you choose a **nickname** and a
 - your **confirmation that you are at least 14**, and when you gave it (§ 11);
 - the date the profile was created and that of the last nickname change.
 
-**Who sees it.** Today only you see your nickname, your avatar and your points, on your fan page: no part of the app shows them to other users. Someone choosing a nickname can only learn that it is already taken, not by whom. The rules of the Curva describe it as public: before others can see it, we will update this policy.
+**Who sees it.** Your nickname and avatar are **public**: choose a nickname that does not say who you are, if you do not want to be recognised. Anyone using the app sees them, without an account too, in these places:
+
+- in the **fans' table**, for the season and for the round (five matches), with your place, your points, the matches you played in and the points you got in the latest ones. It lists everyone with a nickname and at least one match counted; whoever finishes first in a round is named as the round's champion;
+- on your **card**, which opens from the table: it adds since when you have been in the game, how many predictions you got right, how many starters you guess on average and at which of the latest matches you checked in, from home or at the ground;
+- on the **stadium's seats**, if you check in (§ 3.11).
+
+Others never see your name, your email or how you voted. For now these pages are only in the iPhone app, from version 0.7.0, but the table also lists people who play on Android.
+
+**Reporting and blocking.** With an account you can report a fan's nickname, or block the fan. For a **report** we keep who sent it, the nickname reported, the reason, the detail you write if you want to, the date and our decision. Only the people who run the app read it, and the reported fan is not told who reported them. If a nickname breaks the rules of the Curva we may replace it with a temporary one or take the fan out of the table. For a **block** we keep who blocked whom and when: while it lasts, neither of the two sees the other's nickname and avatar. You can remove it whenever you like, in *Blocked fans*.
 
 **Your matches.** The fan page also shows the games of the current matches and those you took part in during the season, with your choices and how they turned out. We work them out from the votes we already keep (§ 3.8), without collecting any other data.
 
@@ -151,7 +161,27 @@ With an account you can join the **fans' game**: you choose a **nickname** and a
 
 **The card you can share.** You can share your fan card as a picture, with your nickname, avatar and points. The app draws it on the phone and sends it where you choose: we do not receive it, and once you have shared it we cannot take it back.
 
-The profile is kept for as long as the account exists and is deleted with it (§ 9). With Analytics (§ 3.3), unless you turned it off, the app records only that you joined the game or put it off, from which screen and with which avatar style, when you change your nickname or avatar and when you share your card: never the nickname or the points.
+The profile is kept for as long as the account exists and is deleted with it (§ 9). With Analytics (§ 3.3), unless you turned it off, the app records only that you joined the game or put it off, from which screen and with which avatar style, when you change your nickname or avatar, when you share your card and when you report or block a fan, with the reason you chose for the report: never the nickname, yours or anyone else's, nor the points.
+
+### 3.11 The Check-in (on iPhone)
+
+On iPhone, for Palermo's official matches, you can do the **Check-in**: you pick a seat in a stadium drawn in 3D and say whether you are following the match from home or at the ground. It is a game, and the seat is symbolic: it does not say where you are really sitting. It needs an account and your fan profile (§ 3.10).
+
+**What we keep.** With your account identifier: the **match**, the **seat** you picked, whether you checked in **from home or at the ground**, when you want your nickname to show, the **date and time** and the **points** it gives you.
+
+**Your location stays on the phone.** Only if you choose *At the ground*, when you check in and each time you change seats, the app asks the iPhone for your **precise location** to check that you are in the ground's area. The app does the check on the phone: your location is not stored and is not sent, to us or to anyone else. We only receive the result, that is, that you were in the ground's area for that match. If you refuse the permission you can check in from home, which does not use your location.
+
+**Who sees it.** Each match's stadium is **public**: anyone using the app, without an account too, sees the seats taken, the nickname and avatar of whoever took them and whether they are at home or at the ground, **in past matches too**. So if you check in at the ground, others can know that you were there. You can choose to show your nickname only *After the match*: until the final whistle your seat reads “Fan at the ground”, then your nickname appears. You choose once per match.
+
+**With no connection.** If there is no connection at the ground, the app keeps the seat, your choice and the time of your check-in on the phone, and sends them by itself when the connection is back, by noon of the day after the match at the latest.
+
+**The ticket you can share.** After checking in you can share your ticket as a picture or a short video. It does not contain your nickname, but if you were at the ground it may say so. The app makes it on the phone and sends it where you choose; if you save it to Photos, the app only asks for permission to add it, without reading your photos. We do not receive it, and once you have shared it we cannot take it back.
+
+A check-in is kept for as long as the account exists, so that you have the history of your matches, and is deleted with the account (§ 9). If you want to remove just one, write to [support@rosanero.app](mailto:support@rosanero.app). With Analytics (§ 3.3), unless you turned it off, the app records that you opened the stadium, checked in, changed seats or shared the ticket, and whether something prevented it: never whether you were at home or at the ground, nor the seat.
+
+### 3.12 Data that stays on the phone
+
+To work with no connection too, on iPhone the app keeps on the phone the latest data it has read: matches, results, tables, line-ups and the Community's pages. If you have an account, also your fan profile, the games you take part in and the communications: it deletes these when you sign out. They are not in the phone's backups and are not sent to anyone; they go if you delete the app.
 
 <h2 id="sez-4">4. Why we process it, and on what legal basis</h2>
 
@@ -168,7 +198,9 @@ The profile is kept for as long as the account exists and is deleted with it (§
 | Inviting you to the beta and writing to you during the test | § 3.5 | Consent — (a) |
 | Sending you the push notifications you turned on and the games' reminders | § 3.6, § 3.8 | Legitimate interest — (f) |
 | Collecting and showing the fans' vote; sending you the *Avvisami* reminders | § 3.8 | Performance of a contract — (b) |
-| Creating and running your fan profile; counting your points and showing you the games you take part in | § 3.10 | Performance of a contract — (b) |
+| Creating and running your fan profile; counting your points, showing you the games you take part in and publishing the fans' table | § 3.10 | Performance of a contract — (b) |
+| Running the Check-in and showing each match's stadium | § 3.11 | Performance of a contract — (b) |
+| Receiving reports about nicknames, deciding on them and enforcing blocks between fans | § 3.10 | Legitimate interest — (f) |
 | Picking, by how the app is used, who receives some announcements | § 3.3, § 3.6 | Legitimate interest — (f) |
 
 </div>
@@ -195,7 +227,7 @@ We do not sell your data and do not share it for third-party marketing. The foll
 - **API-Sports**, our sports data provider, whose server the app downloads crests and player photos from, and which receives the IP address and the technical information of the request (§ 3.9);
 - the **hosting provider** of the infrastructure the service runs on.
 
-Other users of the app see the requests we approve on the board (§ 3.4).
+Other users of the app see the requests we approve on the board (§ 3.4), your nickname, avatar and points in the fans' table (§ 3.10) and the seats of your check-ins (§ 3.11).
 
 We may also disclose data to judicial or other competent authorities where the law requires it.
 
@@ -207,7 +239,9 @@ Some of the providers listed above are based in the United States. Where this in
 
 - **Account data**: for as long as the account exists. If you delete it, the data attached to it is deleted with it (see § 9). It then remains only in the nightly database backups, kept on the same server: we delete those older than 7 days, so within 10 days no trace of it remains. The exception is the account identifier, which we keep a little longer (see *Votes and points*).
 - **Votes and points** (§ 3.8, § 3.10): for as long as the account exists; if you delete it, they are deleted with it. We keep only the deleted account's identifier, a code with no name or email, so as not to give it points again: we delete it at the first points count after 30 days.
-- **Fan profile** (§ 3.10): for as long as the account exists; if you delete it, the profile is deleted with it and your nickname is free again at once. After a change, your previous nickname is held for 30 days.
+- **Fan profile** (§ 3.10): for as long as the account exists; if you delete it, the profile is deleted with it and your nickname is free again at once. After a change, your previous nickname is held for 30 days. A nickname we removed because it broke the rules stays reserved instead, no longer linked to the account in any way, so that nobody takes it again.
+- **Reports and blocks** (§ 3.10): for as long as both the account that made them and the account they are about exist; if either is deleted, they are deleted at once. A block also ends when you remove it.
+- **Check-ins** (§ 3.11): for as long as the account exists; if you delete it, they are deleted with it and the seats are free again. We never keep your location.
 - ***Avvisami* reminders** (§ 3.8): for one match, until about two days after it; for every match, until you turn them off or we delete the installation's registration (see *Push notifications*).
 - **Games' reminders** (§ 3.8): your choices, until we delete the installation's registration; which reminders we sent you for a match, until about two days after it.
 - **Sessions**: until they expire or you sign out.
@@ -221,9 +255,9 @@ Some of the providers listed above are based in the United States. Where this in
 
 <h2 id="sez-9">9. Deleting your account</h2>
 
-You can delete your account **from inside the app**, under *Settings → Delete Account*. Deletion is immediate: it removes your profile, your linked identities, your sessions, your votes, your points and your fan profile (§ 3.10), unlinks your devices' push notification registrations from the account, revokes the authorisation you granted to Apple if you had signed in with Apple, and the app signs you out, removing the session token from your device. It is **irreversible**.
+You can delete your account **from inside the app**, under *Settings → Delete Account*. Deletion is immediate: it removes your profile, your linked identities, your sessions, your votes, your points, your fan profile with its reports and blocks (§ 3.10) and your check-ins (§ 3.11), unlinks your devices' push notification registrations from the account, revokes the authorisation you granted to Apple if you had signed in with Apple, and the app signs you out, removing the session token from your device. It is **irreversible**.
 
-It does not delete: the requests approved on the board, which we remove if you ask us to, even without deleting the account; Firebase data, which is not linked to the account; the push notification registrations, which stay anonymous, so you keep getting the notifications you turned on (§ 3.6); your emails with support; the deleted account's identifier, for about 30 days; the database backups, where the data stays for at most 10 days. Retention periods are in § 8. Step-by-step instructions, including for people who no longer have the app, are on the [Account deletion](/en/delete-account/) page.
+It does not delete: the requests approved on the board, which we remove if you ask us to, even without deleting the account; Firebase data, which is not linked to the account; the push notification registrations, which stay anonymous, so you keep getting the notifications you turned on (§ 3.6); your emails with support; the deleted account's identifier, for about 30 days; a nickname we had removed because it broke the rules, with no link to the account; the database backups, where the data stays for at most 10 days. Retention periods are in § 8. Step-by-step instructions, including for people who no longer have the app, are on the [Account deletion](/en/delete-account/) page.
 
 <h2 id="sez-10">10. Your rights</h2>
 

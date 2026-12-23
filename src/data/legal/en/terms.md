@@ -2,7 +2,7 @@
 title: Terms of Service
 description: The terms of use of the Rosanero app.
 eyebrow: Legal · Terms
-updated: 2026-12-17
+updated: 2026-12-23
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Who we are, and what we are not" }
@@ -106,7 +106,9 @@ On each Palermo match's page you can vote on the **prediction**, the **man of th
 
 Voting needs an account. Each account has one vote per poll. You can change the prediction and *Indovina l'undici* while they are open; the votes for the man of the match and for the worst player are final. Do not use several accounts or automated means to skew the results: if you do, we may cancel the votes concerned, with the points they earned, and, in serious cases, suspend the account (§ 4). How we process the data of votes and points is explained in the [Privacy policy](/en/privacy/) (§ 3.8, § 3.10).
 
-To play you choose a **nickname** and accept *Le regole della Curva* (the rules of the Curva), which the app shows you before you join and which form part of these terms. The nickname may not offend, discriminate or be vulgar, pass itself off as the club, a player, another person or the people who run the app, or contain advertising, links or personal data, yours or anyone else's. If you break the rules we may replace your nickname with a temporary one or suspend you from the game and, in serious cases, suspend the account (§ 4). If the rules change we show them to you again, and you need to accept them to keep playing. How we process the nickname and the avatar is explained in the [Privacy policy](/en/privacy/) (§ 3.10).
+To play you choose a **nickname** and accept *Le regole della Curva* (the rules of the Curva), which the app shows you before you join and which form part of these terms. The nickname may not offend, discriminate or be vulgar, pass itself off as the club, a player, another person or the people who run the app, or contain advertising, links or personal data, yours or anyone else's. Nicknames, avatars and points are **public**: they appear in the fans' table, which anyone using the app can see. If another fan's nickname breaks the rules you can report it from their card, and you can block anyone you no longer want to see. If you break the rules we may replace your nickname with a temporary one, take you out of the table or suspend you from the game and, in serious cases, suspend the account (§ 4). If the rules change we show them to you again, and you need to accept them to keep playing. How we process the nickname and the avatar is explained in the [Privacy policy](/en/privacy/) (§ 3.10).
+
+On iPhone there is also the **Check-in**: you pick a seat in a stadium drawn in 3D and say whether you are following the match from home or at the ground. This is a game too: the seat is symbolic, the check-in **is not a ticket** and does not prove you were at the ground, which you can only enter with your own valid ticket. It entitles you to no prize. The seats taken, with the nickname, are public, in past matches too. Using a false location for a check-in at the ground is against the rules of the Curva. How we process this data is explained in the [Privacy policy](/en/privacy/) (§ 3.11).
 
 <h2 id="sez-10">10. Availability</h2>
 

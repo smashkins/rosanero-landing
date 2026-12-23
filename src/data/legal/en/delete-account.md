@@ -2,7 +2,7 @@
 title: Account deletion
 description: How to delete your Rosanero account from the app or by email, even without the app, and what gets deleted and what does not.
 eyebrow: Account deletion
-updated: 2026-12-16
+updated: 2026-12-23
 placeholder: false
 toc:
   - { id: in-app, label: From the app }
@@ -40,7 +40,8 @@ From the app, deletion is immediate; by email, it happens within 30 days. The fo
 - your **linked identities** (Apple, Google, email and password), the tokens issued by Apple and Google, and the password hash;
 - your **sessions**, each with the IP address and user agent recorded when it was opened;
 - your **votes** (the prediction, the man of the match, the worst player and *Indovina l'undici*), which are also taken out of the totals, and your **points**;
-- your **fan profile**, if you had created one: the nickname, the previous one too if you had changed it less than 30 days before, the avatar, the version of the rules of the Curva you had accepted and your confirmation that you are at least 14. The nickname becomes available to others at once.
+- your **fan profile**, if you had created one: the nickname, the previous one too if you had changed it less than 30 days before, the avatar, the version of the rules of the Curva you had accepted and your confirmation that you are at least 14. The nickname becomes available to others at once;
+- your **check-ins**, with the seat and whether you were at home or at the ground, and the **reports** and **blocks** between you and other fans.
 
 Also:
 
@@ -57,6 +58,7 @@ If you signed in with Google, Rosanero may remain listed among the third-party a
 - **Firebase data.** The crash and usage data collected by Firebase is not linked to the account. Crash reports are kept for 90 days, usage events for 2 months; after that only aggregated reports remain, which do not identify anyone.
 - **Push notifications.** Your devices' registrations, iPhone and Android, stay, no longer tied to any account, so you keep getting the notifications you turned on. To stop getting them, turn them off in the phone's settings or in the app, under *Settings → Notifications*. We delete a registration after 90 days in which the app is not opened, for example if you uninstall it.
 - **The account identifier.** We keep only this code, with no name or email, so as not to give points again to a deleted account. We delete it at the first points count after 30 days.
+- **A nickname we removed.** If we had replaced your nickname because it broke the rules of the Curva, the old one stays reserved, with no link to you, so that nobody takes it again.
 - **Support emails.** The emails you send us, including the deletion request, are kept for 12 months from the last message.
 - **Backups.** Every night we save a copy of the database on the same server and delete the copies older than 7 days: within 10 days of deletion, nothing of your account remains in the backups, except the identifier above for as long as we keep it. There are no other copies.
 - **Beta.** A beta sign-up is separate from the account. To leave the test, write to us at [support@rosanero.app](mailto:support@rosanero.app).

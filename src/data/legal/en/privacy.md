@@ -2,7 +2,7 @@
 title: Privacy Policy
 description: What personal data the Rosanero app processes, why, and what rights you have.
 eyebrow: Legal · Privacy
-updated: 2026-12-23
+updated: 2026-12-26
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Data controller" }
@@ -129,7 +129,7 @@ With *Avvisami* you can ask to be told when the line-ups are out or the vote ope
 
 There are also **reminders of the games** you have not played yet. You set them in *Settings → Notifications* or from your fan page: you choose for which games you want them and, for the games that close before the match, at which moment. If you sign in with an account they are already on, but if you were already using the app they are on only if you had turned the vote's reminders on; you can turn them off at any time. These choices, too, belong to the app installation, and we use the link with the account so as not to remind you of a game you have already played. For each match we record which reminders we sent you, which we did not because you had already played, and whether you played after getting them: we need it so as not to send you too many, and to understand whether they are useful. We delete it about two days after the match; only overall counts remain, which do not identify anyone.
 
-On iPhone, the games' reminders include one for the *Check-in* (§ 3.11), when it opens. Also on iPhone, at the end of each round of five matches you may get a notification with the player the fans voted for most and, if you are first in the round's table, with your result (§ 3.10). It is on from the start, without an account too, if you allowed notifications: turn it off with *End of round*, in *Settings → Notifications*.
+The games' reminders include one for the *Check-in* (§ 3.11), when it opens. At the end of each round of five matches you may also get a notification with the player the fans voted for most and, if you are first in the round's table, with your result (§ 3.10). It is on from the start, without an account too, if you allowed notifications: turn it off with *End of round*, in *Settings → Notifications*.
 
 ### 3.9 Team crests and player photos
 
@@ -151,7 +151,7 @@ With an account you can join the **fans' game**: you choose a **nickname** and a
 - on your **card**, which opens from the table: it adds since when you have been in the game, how many predictions you got right, how many starters you guess on average and at which of the latest matches you checked in, from home or at the ground;
 - on the **stadium's seats**, if you check in (§ 3.11).
 
-Others never see your name, your email or how you voted. For now these pages are only in the iPhone app, from version 0.7.0, but the table also lists people who play on Android.
+Others never see your name, your email or how you voted. These pages are in the app from version 0.7.0, on iPhone and on Android, but the table also lists people who play on an earlier version.
 
 **Reporting and blocking.** With an account you can report a fan's nickname, or block the fan. For a **report** we keep who sent it, the nickname reported, the reason, the detail you write if you want to, the date and our decision. Only the people who run the app read it, and the reported fan is not told who reported them. If a nickname breaks the rules of the Curva we may replace it with a temporary one or take the fan out of the table. For a **block** we keep who blocked whom and when: while it lasts, neither of the two sees the other's nickname and avatar. You can remove it whenever you like, in *Blocked fans*.
 
@@ -163,25 +163,25 @@ Others never see your name, your email or how you voted. For now these pages are
 
 The profile is kept for as long as the account exists and is deleted with it (§ 9). With Analytics (§ 3.3), unless you turned it off, the app records only that you joined the game or put it off, from which screen and with which avatar style, when you change your nickname or avatar, when you share your card and when you report or block a fan, with the reason you chose for the report: never the nickname, yours or anyone else's, nor the points.
 
-### 3.11 The Check-in (on iPhone)
+### 3.11 The Check-in
 
-On iPhone, for Palermo's official matches, you can do the **Check-in**: you pick a seat in a stadium drawn in 3D and say whether you are following the match from home or at the ground. It is a game, and the seat is symbolic: it does not say where you are really sitting. It needs an account and your fan profile (§ 3.10).
+From version 0.7.0 of the app, on iPhone and on Android, you can do the **Check-in** for Palermo's official matches: you pick a seat in a stadium drawn in 3D and say whether you are following the match from home or at the ground. It is a game, and the seat is symbolic: it does not say where you are really sitting. It needs an account and your fan profile (§ 3.10).
 
 **What we keep.** With your account identifier: the **match**, the **seat** you picked, whether you checked in **from home or at the ground**, when you want your nickname to show, the **date and time** and the **points** it gives you.
 
-**Your location stays on the phone.** Only if you choose *At the ground*, when you check in and each time you change seats, the app asks the iPhone for your **precise location** to check that you are in the ground's area. The app does the check on the phone: your location is not stored and is not sent, to us or to anyone else. We only receive the result, that is, that you were in the ground's area for that match. If you refuse the permission you can check in from home, which does not use your location.
+**Your location stays on the phone.** Only if you choose *At the ground*, when you check in and each time you change seats, the app asks the phone for your **precise location** to check that you are in the ground's area. The app does the check on the phone: your location is not stored and is not sent, to us or to anyone else. We only receive the result, that is, that you were in the ground's area for that match. If you refuse the permission you can check in from home, which does not use your location.
 
 **Who sees it.** Each match's stadium is **public**: anyone using the app, without an account too, sees the seats taken, the nickname and avatar of whoever took them and whether they are at home or at the ground, **in past matches too**. So if you check in at the ground, others can know that you were there. You can choose to show your nickname only *After the match*: until the final whistle your seat reads “Fan at the ground”, then your nickname appears. You choose once per match.
 
 **With no connection.** If there is no connection at the ground, the app keeps the seat, your choice and the time of your check-in on the phone, and sends them by itself when the connection is back, by noon of the day after the match at the latest.
 
-**The ticket you can share.** After checking in you can share your ticket as a picture or a short video. It does not contain your nickname, but if you were at the ground it may say so. The app makes it on the phone and sends it where you choose; if you save it to Photos, the app only asks for permission to add it, without reading your photos. We do not receive it, and once you have shared it we cannot take it back.
+**The ticket you can share.** After checking in you can share your ticket as a picture or a short video. It does not contain your nickname, but if you were at the ground it may say so. The app makes it on the phone and sends it where you choose; if you save it to Photos on iPhone, the app only asks for permission to add it, without reading your photos. We do not receive it, and once you have shared it we cannot take it back.
 
 A check-in is kept for as long as the account exists, so that you have the history of your matches, and is deleted with the account (§ 9). If you want to remove just one, write to [support@rosanero.app](mailto:support@rosanero.app). With Analytics (§ 3.3), unless you turned it off, the app records that you opened the stadium, checked in, changed seats or shared the ticket, and whether something prevented it: never whether you were at home or at the ground, nor the seat.
 
 ### 3.12 Data that stays on the phone
 
-To work with no connection too, on iPhone the app keeps on the phone the latest data it has read: matches, results, tables, line-ups and the Community's pages. If you have an account, also your fan profile, the games you take part in and the communications: it deletes these when you sign out. They are not in the phone's backups and are not sent to anyone; they go if you delete the app.
+To work with no connection too, the app keeps on the phone the latest data it has read: matches, results, tables, line-ups and the Community's pages. If you have an account, also your fan profile, the games you take part in and the communications: it deletes these when you sign out. They are not in the phone's backups and are not sent to anyone; they go if you delete the app.
 
 <h2 id="sez-4">4. Why we process it, and on what legal basis</h2>
 

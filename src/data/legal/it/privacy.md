@@ -2,7 +2,7 @@
 title: Informativa sulla privacy
 description: Quali dati personali tratta l'app Rosanero, perché, e quali diritti hai.
 eyebrow: Legale · Privacy
-updated: 2026-12-23
+updated: 2026-12-26
 placeholder: false
 toc:
   - { id: sez-1, label: "1. Titolare del trattamento" }
@@ -127,7 +127,7 @@ Con *Avvisami* puoi chiedere di essere avvisato quando escono le formazioni o si
 
 Ci sono anche i **promemoria dei giochi** che non hai ancora fatto. Li regoli in *Impostazioni → Notifiche* o dalla tua pagina del tifoso: scegli per quali giochi li vuoi e, per quelli che chiudono prima della partita, in quale momento. Se accedi con un account sono già attivi, ma se usavi già l'app lo sono solo se avevi acceso gli avvisi del voto; puoi spegnerli quando vuoi. Anche queste scelte sono legate all'installazione dell'app, e usiamo il collegamento con l'account per non ricordarti un gioco che hai già fatto. Per ogni partita registriamo quali promemoria ti abbiamo inviato, quali no perché avevi già giocato, e se hai giocato dopo averli ricevuti: ci serve per non mandartene troppi e per capire se sono utili. Lo cancelliamo circa due giorni dopo la partita; restano solo conteggi complessivi, che non identificano nessuno.
 
-Su iPhone, tra i promemoria dei giochi c'è anche quello del *Check-in* (§ 3.11), quando apre. Sempre su iPhone, alla fine di ogni turno di cinque partite può arrivarti una notifica con il giocatore più votato dai tifosi e, se sei primo nella classifica del turno, con il tuo risultato (§ 3.10). È attiva dall'inizio, anche senza account, se hai concesso il permesso per le notifiche: la spegni con *Fine del turno*, in *Impostazioni → Notifiche*.
+Tra i promemoria dei giochi c'è anche quello del *Check-in* (§ 3.11), quando apre. Alla fine di ogni turno di cinque partite può arrivarti anche una notifica con il giocatore più votato dai tifosi e, se sei primo nella classifica del turno, con il tuo risultato (§ 3.10). È attiva dall'inizio, anche senza account, se hai concesso il permesso per le notifiche: la spegni con *Fine del turno*, in *Impostazioni → Notifiche*.
 
 ### 3.9 Stemmi e foto dei giocatori
 
@@ -149,7 +149,7 @@ Con un account puoi entrare nel **gioco dei tifosi**: scegli un **nickname** e u
 - nella tua **tessera**, che si apre dalla classifica: aggiunge da quando sei nel gioco, quanti pronostici hai indovinato, quanti titolari indovini in media e a quali delle ultime partite hai fatto il check-in, da casa o allo stadio;
 - sui **posti dello stadio**, se fai il check-in (§ 3.11).
 
-Gli altri non vedono mai il tuo nome, la tua email né come hai votato. Per ora queste pagine sono solo nell'app per iPhone, dalla versione 0.7.0, ma nella classifica c'è anche chi gioca da Android.
+Gli altri non vedono mai il tuo nome, la tua email né come hai votato. Queste pagine sono nell'app dalla versione 0.7.0, su iPhone e su Android, ma nella classifica c'è anche chi gioca da una versione precedente.
 
 **Segnalare e bloccare.** Con un account puoi segnalare il nickname di un tifoso o bloccarlo. Di una **segnalazione** conserviamo chi l'ha inviata, il nickname segnalato, il motivo, il dettaglio che scrivi se vuoi, la data e la nostra decisione. La legge solo chi gestisce l'app, e il tifoso segnalato non viene a sapere chi l'ha segnalato. Se un nickname viola le regole della Curva possiamo sostituirlo con uno provvisorio o togliere il tifoso dalla classifica. Di un **blocco** conserviamo chi ha bloccato chi e quando: finché dura, nessuno dei due vede il nickname e l'avatar dell'altro. Puoi toglierlo quando vuoi, in *Tifosi bloccati*.
 
@@ -161,25 +161,25 @@ Gli altri non vedono mai il tuo nome, la tua email né come hai votato. Per ora 
 
 Il profilo resta finché l'account esiste e viene cancellato con l'account (§ 9). Con Analytics (§ 3.3), se non l'hai spento, l'app registra solo che sei entrato nel gioco o hai rimandato, da quale schermata e con quale stile di avatar, quando cambi nickname o avatar, quando condividi la tessera e quando segnali o blocchi un tifoso, con il motivo che hai scelto per la segnalazione: mai il nickname, tuo o di altri, né i punti.
 
-### 3.11 Il Check-in (su iPhone)
+### 3.11 Il Check-in
 
-Su iPhone, per le partite ufficiali del Palermo, puoi fare il **Check-in**: scegli un posto in uno stadio disegnato in 3D e dici se segui la partita da casa o allo stadio. È un gioco, e il posto è simbolico: non dice dove sei seduto davvero. Servono un account e il profilo da tifoso (§ 3.10).
+Dalla versione 0.7.0 dell'app, su iPhone e su Android, per le partite ufficiali del Palermo puoi fare il **Check-in**: scegli un posto in uno stadio disegnato in 3D e dici se segui la partita da casa o allo stadio. È un gioco, e il posto è simbolico: non dice dove sei seduto davvero. Servono un account e il profilo da tifoso (§ 3.10).
 
 **Cosa conserviamo.** Con l'identificativo del tuo account: la **partita**, il **posto** scelto, se l'hai fatto **da casa o allo stadio**, quando vuoi che si veda il tuo nickname, la **data e l'ora** e i **punti** che ti dà.
 
-**La tua posizione resta sul telefono.** Solo se scegli *Allo stadio*, quando fai il check-in e a ogni cambio di posto, l'app chiede all'iPhone la **posizione precisa** per controllare che tu sia nella zona dello stadio. Il controllo lo fa l'app sul telefono: la posizione non viene salvata e non viene inviata, né a noi né ad altri. A noi arriva solo il risultato, cioè che eri nella zona dello stadio per quella partita. Se rifiuti il permesso puoi fare il check-in da casa, che non usa la posizione.
+**La tua posizione resta sul telefono.** Solo se scegli *Allo stadio*, quando fai il check-in e a ogni cambio di posto, l'app chiede al telefono la **posizione precisa** per controllare che tu sia nella zona dello stadio. Il controllo lo fa l'app sul telefono: la posizione non viene salvata e non viene inviata, né a noi né ad altri. A noi arriva solo il risultato, cioè che eri nella zona dello stadio per quella partita. Se rifiuti il permesso puoi fare il check-in da casa, che non usa la posizione.
 
 **Chi lo vede.** Lo stadio di ogni partita è **pubblico**: chiunque usi l'app, anche senza account, vede i posti occupati, il nickname e l'avatar di chi li occupa e se è da casa o allo stadio, **anche nelle partite passate**. Quindi, se fai il check-in allo stadio, gli altri possono sapere che eri lì. Puoi però scegliere di mostrare il nickname solo *Dopo la partita*: fino al fischio finale sul tuo posto si legge «Tifoso allo stadio», poi compare il nickname. La scelta si fa una volta sola per partita.
 
 **Senza rete.** Se allo stadio manca la connessione, l'app tiene sul telefono il posto, la tua scelta e l'ora del check-in, e li invia da sola quando torna la rete, al massimo entro mezzogiorno del giorno dopo la partita.
 
-**Il biglietto da condividere.** Dopo il check-in puoi condividere il tuo biglietto come immagine o come breve video. Non contiene il nickname, ma se eri allo stadio può dirlo. L'app lo crea sul telefono e lo invia dove scegli tu; se lo salvi in Foto, l'app chiede solo il permesso di aggiungerlo, senza leggere le tue foto. Noi non lo riceviamo, e dopo che l'hai condiviso non possiamo ritirarlo.
+**Il biglietto da condividere.** Dopo il check-in puoi condividere il tuo biglietto come immagine o come breve video. Non contiene il nickname, ma se eri allo stadio può dirlo. L'app lo crea sul telefono e lo invia dove scegli tu; se su iPhone lo salvi in Foto, l'app chiede solo il permesso di aggiungerlo, senza leggere le tue foto. Noi non lo riceviamo, e dopo che l'hai condiviso non possiamo ritirarlo.
 
 Il check-in resta finché l'account esiste, perché tu abbia lo storico delle tue partite, e viene cancellato con l'account (§ 9). Se vuoi toglierne uno solo, scrivici a [support@rosanero.app](mailto:support@rosanero.app). Con Analytics (§ 3.3), se non l'hai spento, l'app registra che hai aperto lo stadio, fatto il check-in, cambiato posto o condiviso il biglietto, e se qualcosa l'ha impedito: mai se eri da casa o allo stadio, né il posto.
 
 ### 3.12 I dati che restano sul telefono
 
-Per funzionare anche senza rete, su iPhone l'app conserva sul telefono gli ultimi dati che ha letto: partite, risultati, classifiche, formazioni e le pagine della Community. Se hai un account, anche il tuo profilo da tifoso, i giochi a cui partecipi e le comunicazioni: questi li cancella quando esci dall'account. Non finiscono nei backup del telefono e non vengono inviati a nessuno; spariscono se elimini l'app.
+Per funzionare anche senza rete, l'app conserva sul telefono gli ultimi dati che ha letto: partite, risultati, classifiche, formazioni e le pagine della Community. Se hai un account, anche il tuo profilo da tifoso, i giochi a cui partecipi e le comunicazioni: questi li cancella quando esci dall'account. Non finiscono nei backup del telefono e non vengono inviati a nessuno; spariscono se elimini l'app.
 
 <h2 id="sez-4">4. Perché trattiamo questi dati e su quale base giuridica</h2>
 
